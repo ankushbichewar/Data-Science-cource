@@ -1,0 +1,48 @@
+import numpy as np
+import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler, LabelEncoder
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import r2_score, mean_squared_error
+
+# Load data
+df = pd.read_csv("Housing.csv")
+
+# Fix categorical columns detection
+cat_cols = df.select_dtypes(include=['object', 'str']).columns
+print("Categorical columns:", cat_cols.tolist())
+
+# Encode categorical variables
+le = LabelEncoder()
+for col in cat_cols:
+    df[col] = le.fit_transform(df[col])
+
+print("Data after encoding:")
+print(df.head())
+
+# Split features and target
+X = df.drop('price', axis=1)
+y = df['price']
+
+# Train-test split
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
+
+# Scale features
+scaler = StandardScaler()
+X_train_scaled = scaler.fit_transform(X_train)
+X_test_scaled = scaler.transform(X_test)
+
+# Train model
+model = LinearRegression()
+model.fit(X_train_scaled, y_train)
+
+# Predictions
+y_pred = model.predict(X_test_scaled)
+
+# Metrics
+r2 = r2_score(y_test, y_pred)
+mse = mean_squared_error(y_test, y_pred)
+
+print(f"\nModel Performance:")
+print(f"R² Score: {r2:.4f}")
+print(f"RMSE: {np.sqrt(mse):.2f}")

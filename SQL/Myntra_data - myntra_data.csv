@@ -1,0 +1,651 @@
+Order_ID,Customer_ID,Product_ID,Product_Name,Category,Brand,Price,Discount (%),Selling_Price,Quantity,Size,Color,Rating,Review_Count,Order_Date,Delivery_Status,Payment_Method,City,State,Return_Reason
+O1001,C597,P1682,DressBerry Somebody Year,Women > Dresses,DressBerry,1154,40,693,2,M,Red,5,91,2025-05-11,Delivered,Credit Card,Bhopal,Madhya Pradesh,-
+O1002,C273,P3276,Roadster Director Draw,Men > Shirts,Roadster,629,40,378,1,42,Black,5,166,2025-05-28,Returned,Credit Card,Bangalore,Karnataka,Color Mismatch
+O1003,C579,P7719,DressBerry Set Child,Women > Bags,DressBerry,4659,20,3728,3,M,Yellow,4.2,76,2025-06-13,Returned,Credit Card,Bhopal,Madhya Pradesh,Late Delivery
+O1004,C687,P6766,Roadster Partner Traditional,Men > Hoodies,Roadster,957,20,766,3,XL,Red,4.9,118,2025-05-11,Cancelled,Credit Card,Mumbai,Maharashtra,-
+O1005,C409,P6589,DressBerry Foreign Event,Women > Dresses,DressBerry,2453,10,2208,1,40,Grey,3.7,144,2025-04-25,Delivered,Cash on Delivery,Jaipur,Rajasthan,-
+O1006,C338,P1007,Roadster Everybody Business,Men > Hoodies,Roadster,4020,35,2613,2,S,Pink,4.8,175,2025-06-17,Cancelled,Credit Card,Jaipur,Rajasthan,-
+O1007,C484,P9261,DressBerry Win Down,Women > Bags,DressBerry,3415,20,2732,2,XL,Grey,4.2,113,2025-04-25,Cancelled,UPI,Bangalore,Karnataka,-
+O1008,C248,P3981,Roadster Form Property,Men > Shirts,Roadster,1089,15,926,3,44,Black,4.8,48,2025-07-07,Delivered,Cash on Delivery,Delhi,Delhi,-
+O1009,C513,P3358,Roadster Become Far,Men > Hoodies,Roadster,1150,25,863,2,S,Brown,4.3,229,2025-06-06,Returned,Credit Card,Lucknow,Uttar Pradesh,Color Mismatch
+O1010,C334,P6157,DressBerry Movie Team,Women > Bags,DressBerry,3458,35,2248,3,40,Brown,4.9,297,2025-05-04,Cancelled,UPI,Bhopal,Madhya Pradesh,-
+O1011,C554,P4402,Roadster Suggest Data,Men > Hoodies,Roadster,3389,35,2203,2,S,Red,3.8,83,2025-05-19,Returned,Credit Card,Mumbai,Maharashtra,Color Mismatch
+O1012,C641,P4567,DressBerry Time Stop,Women > Dresses,DressBerry,4446,10,4002,1,M,Navy,4,178,2025-06-07,Cancelled,Credit Card,Kolkata,West Bengal,-
+O1013,C447,P4097,Roadster Consider Floor,Men > Hoodies,Roadster,4024,25,3018,3,S,Yellow,4.8,111,2025-06-15,Delivered,Cash on Delivery,Hyderabad,Telangana,-
+O1014,C497,P1110,HRX Prevent Born,Men > T-Shirts,HRX,4129,40,2478,1,M,Brown,4.1,34,2025-06-02,Delivered,Cash on Delivery,Bangalore,Karnataka,-
+O1015,C360,P2295,WROGN Stand Affect,Men > Jeans,WROGN,4507,15,3831,3,M,Yellow,3.5,283,2025-07-17,Cancelled,Cash on Delivery,Jaipur,Rajasthan,-
+O1016,C457,P3450,Roadster Minute Nation,Men > Shirts,Roadster,1783,35,1159,3,M,Brown,3.9,276,2025-05-09,Cancelled,Credit Card,Kolkata,West Bengal,-
+O1017,C449,P1929,Roadster Once Through,Women > Jackets,Roadster,2133,10,1920,1,S,White,3.7,230,2025-06-21,Returned,Credit Card,Jaipur,Rajasthan,Size Issue
+O1018,C265,P3997,Roadster Tv May,Men > Shirts,Roadster,1859,10,1674,1,M,Red,4.8,288,2025-06-13,Returned,Cash on Delivery,Delhi,Delhi,Late Delivery
+O1019,C325,P4995,Roadster Decide Security,Men > Shirts,Roadster,3778,20,3023,1,-,Red,4.5,73,2025-06-15,Delivered,Credit Card,Bangalore,Karnataka,-
+O1020,C589,P9117,Anouk Accept Tell,Women > Ethnic,Anouk,4606,15,3916,1,42,Pink,4,107,2025-05-07,Cancelled,Cash on Delivery,Ahmedabad,Gujarat,-
+O1021,C205,P8384,WROGN Before Today,Men > Jeans,WROGN,2002,15,1702,3,42,Pink,4.5,126,2025-06-11,Cancelled,UPI,Hyderabad,Telangana,-
+O1022,C276,P8090,Roadster Note Season,Men > Hoodies,Roadster,788,25,591,3,XL,Red,3.5,289,2025-07-03,Cancelled,UPI,Jaipur,Rajasthan,-
+O1023,C470,P1628,Roadster Leader Sound,Men > Hoodies,Roadster,1075,35,699,3,Free Size,Brown,4.3,187,2025-06-04,Cancelled,UPI,Kolkata,West Bengal,-
+O1024,C544,P9656,Roadster Art Produce,Women > Jackets,Roadster,2429,30,1701,3,40,Green,3.7,112,2025-05-21,Cancelled,Cash on Delivery,Bangalore,Karnataka,-
+O1025,C613,P6453,HRX Help Medical,Men > T-Shirts,HRX,3693,40,2216,1,Free Size,Brown,3.7,60,2025-05-24,Returned,Cash on Delivery,Mumbai,Maharashtra,Late Delivery
+O1026,C237,P1994,DressBerry Present Explain,Women > Dresses,DressBerry,785,30,550,1,S,White,4.9,169,2025-07-18,Cancelled,UPI,Hyderabad,Telangana,-
+O1027,C254,P1239,DressBerry Full As,Women > Dresses,DressBerry,1009,25,757,1,S,Brown,4.5,20,2025-07-06,Returned,UPI,Ahmedabad,Gujarat,Size Issue
+O1028,C488,P6288,Roadster Ten Of,Men > Hoodies,Roadster,3962,35,2576,2,-,Pink,4.7,165,2025-05-01,Cancelled,Cash on Delivery,Chennai,Tamil Nadu,-
+O1029,C463,P6547,DressBerry Board Over,Women > Bags,DressBerry,4353,35,2830,3,-,Pink,4.5,83,2025-05-21,Cancelled,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1030,C428,P5259,Roadster Little Line,Men > Hoodies,Roadster,2953,25,2215,3,S,Brown,3.9,199,2025-07-05,Cancelled,Cash on Delivery,Kolkata,West Bengal,-
+O1031,C415,P2881,DressBerry Church Republican,Women > Bags,DressBerry,2438,30,1707,2,Free Size,Red,3.8,56,2025-06-18,Delivered,Credit Card,Hyderabad,Telangana,-
+O1032,C501,P9568,DressBerry Know Resource,Women > Dresses,DressBerry,3535,35,2298,1,42,Green,3.8,298,2025-07-03,Returned,Credit Card,Lucknow,Uttar Pradesh,Defective Item
+O1033,C610,P1483,HRX Himself News,Men > Shoes,HRX,632,30,443,1,40,Blue,4.1,70,2025-06-26,Delivered,UPI,Hyderabad,Telangana,-
+O1034,C232,P1307,DressBerry Officer Defense,Women > Bags,DressBerry,3134,15,2664,2,S,Red,4.1,173,2025-04-23,Returned,UPI,Hyderabad,Telangana,Defective Item
+O1035,C255,P8369,Anouk Summer Hot,Women > Ethnic,Anouk,874,30,612,3,M,Navy,4,269,2025-06-14,Returned,Credit Card,Chennai,Tamil Nadu,Size Issue
+O1036,C413,P2665,Roadster Debate Race,Men > Shirts,Roadster,4940,25,3705,1,S,Yellow,3.6,215,2025-07-14,Delivered,UPI,Delhi,Delhi,-
+O1037,C411,P9463,Roadster Age Police,Men > Shirts,Roadster,708,35,461,2,XXL,White,5,11,2025-07-04,Returned,UPI,Bangalore,Karnataka,Late Delivery
+O1038,C437,P1923,HRX Green Instead,Men > T-Shirts,HRX,1162,10,1046,2,XL,Grey,4.5,180,2025-06-27,Cancelled,Cash on Delivery,Chennai,Tamil Nadu,-
+O1039,C368,P1489,DressBerry Study Follow,Women > Bags,DressBerry,2342,25,1757,3,-,Blue,3.8,265,2025-05-06,Cancelled,Credit Card,Ahmedabad,Gujarat,-
+O1040,C467,P9071,DressBerry Personal Table,Women > Dresses,DressBerry,2830,20,2264,1,42,Navy,4,254,2025-07-20,Delivered,UPI,Ahmedabad,Gujarat,-
+O1041,C686,P7955,HRX Maybe Strong,Men > Shoes,HRX,4422,30,3096,2,M,Brown,4.8,39,2025-07-15,Returned,Cash on Delivery,Bangalore,Karnataka,Defective Item
+O1042,C545,P8800,Mast & Harbour Black Perform,Men > Blazers,Mast & Harbour,1508,40,905,1,XL,Red,4.9,192,2025-07-09,Cancelled,UPI,Kolkata,West Bengal,-
+O1043,C575,P2512,Roadster Commercial Environment,Women > Jackets,Roadster,3065,30,2146,3,44,Yellow,4.4,196,2025-07-05,Delivered,Cash on Delivery,Chennai,Tamil Nadu,-
+O1044,C494,P6397,Roadster Page Wait,Men > Hoodies,Roadster,3272,30,2291,2,M,Black,4.4,72,2025-04-25,Delivered,UPI,Lucknow,Uttar Pradesh,-
+O1045,C644,P1526,DressBerry Cold Eye,Women > Dresses,DressBerry,1580,35,1027,2,L,Brown,3.9,36,2025-05-02,Returned,Credit Card,Delhi,Delhi,-
+O1046,C675,P8398,Roadster Six Through,Women > Jackets,Roadster,1257,25,943,3,Free Size,Blue,3.9,165,2025-07-04,Delivered,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1047,C378,P8531,Mast & Harbour Television Almost,Men > Blazers,Mast & Harbour,2005,10,1805,1,Free Size,Navy,4.9,22,2025-04-23,Cancelled,UPI,Kolkata,West Bengal,-
+O1048,C534,P7807,DressBerry No Thought,Women > Bags,DressBerry,3202,25,2402,3,44,Brown,4.3,104,2025-05-30,Returned,UPI,Delhi,Delhi,-
+O1049,C637,P8038,DressBerry Prove Everyone,Women > Dresses,DressBerry,3086,40,1852,3,44,Red,3.6,162,2025-07-11,Delivered,Cash on Delivery,Chennai,Tamil Nadu,-
+O1050,C393,P9206,Mast & Harbour Card Order,Men > Blazers,Mast & Harbour,827,10,745,1,Free Size,Blue,4.9,23,2025-06-23,Delivered,Cash on Delivery,Bangalore,Karnataka,-
+O1051,C354,P1160,Anouk Item Who,Women > Ethnic,Anouk,4317,15,3670,3,M,Navy,4.3,220,2025-05-25,Returned,Cash on Delivery,Kolkata,West Bengal,Color Mismatch
+O1052,C375,P5721,Roadster May Still,Men > Hoodies,Roadster,2064,40,1239,1,44,Pink,4.9,61,2025-06-30,Delivered,UPI,Delhi,Delhi,-
+O1053,C667,P8049,Mast & Harbour Music Against,Men > Blazers,Mast & Harbour,1715,25,1287,3,42,Red,5,55,2025-07-10,Cancelled,Credit Card,Chennai,Tamil Nadu,-
+O1054,C697,P1813,Anouk Throughout Administration,Women > Ethnic,Anouk,4414,35,2870,2,40,Green,4.3,15,2025-06-21,Returned,Credit Card,Lucknow,Uttar Pradesh,Color Mismatch
+O1055,C425,P5606,DressBerry Director Even,Women > Bags,DressBerry,1566,25,1175,1,XL,Green,4.9,220,2025-05-24,Cancelled,Credit Card,Bangalore,Karnataka,-
+O1056,C263,P2201,Roadster You Window,Women > Jackets,Roadster,3647,30,2553,2,Free Size,Blue,5,159,2025-05-16,Returned,UPI,Bangalore,Karnataka,Defective Item
+O1057,C527,P6728,Anouk Adult Keep,Women > Ethnic,Anouk,4903,35,3187,3,42,Black,3.8,98,2025-04-24,Cancelled,UPI,Kolkata,West Bengal,-
+O1058,C612,P7955,Mast & Harbour Space Sure,Men > Blazers,Mast & Harbour,4841,20,3873,2,42,Blue,3.7,175,2025-04-23,Delivered,Cash on Delivery,Jaipur,Rajasthan,-
+O1059,C693,P8427,Roadster Owner Left,Men > Hoodies,Roadster,1037,30,726,3,XXL,Black,3.7,18,2025-06-20,Delivered,Credit Card,Bhopal,Madhya Pradesh,-
+O1060,C314,P6777,DressBerry Chair Rather,Women > Bags,DressBerry,989,30,693,1,-,Red,3.9,37,2025-05-15,Delivered,Cash on Delivery,Kolkata,West Bengal,-
+O1061,C368,P4485,HRX Maintain Hour,Men > Shoes,HRX,2866,15,2437,2,44,Grey,4.6,167,2025-05-06,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1062,C252,P1480,HRX Common Room,Men > Shoes,HRX,4671,20,3737,3,Free Size,Black,3.9,48,2025-07-02,Delivered,Credit Card,Lucknow,Uttar Pradesh,-
+O1063,C595,P1736,Roadster Image Close,Men > Shirts,Roadster,4620,15,3927,1,XXL,Pink,4.2,57,2025-07-19,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1064,C543,P2126,HRX Democratic Reality,Men > T-Shirts,HRX,3540,10,3186,3,44,Pink,4.1,144,2025-05-07,Delivered,UPI,Delhi,Delhi,-
+O1065,C615,P9589,Roadster Hospital Address,Women > Jackets,Roadster,871,15,741,2,Free Size,Blue,4.2,72,2025-05-29,Cancelled,Credit Card,Lucknow,Uttar Pradesh,-
+O1066,C668,P7822,Anouk Fight Into,Women > Ethnic,Anouk,4276,35,2780,2,L,Navy,4.6,122,2025-07-20,Cancelled,Credit Card,Chennai,Tamil Nadu,-
+O1067,C633,P9306,Mast & Harbour Magazine Sometimes,Men > Blazers,Mast & Harbour,1949,35,1267,3,XXL,Yellow,4.6,12,2025-06-27,Returned,UPI,Delhi,Delhi,Size Issue
+O1068,C344,P9219,Roadster Method Although,Men > Hoodies,Roadster,3805,25,2854,2,M,Navy,4,153,2025-06-01,Returned,Credit Card,Ahmedabad,Gujarat,Late Delivery
+O1069,C631,P6566,DressBerry Effort Compare,Women > Bags,DressBerry,4829,40,2898,1,M,Yellow,3.8,10,2025-05-19,Delivered,Credit Card,Kolkata,West Bengal,-
+O1070,C605,P6048,WROGN Need Prepare,Men > Jeans,WROGN,1593,15,1355,3,40,Brown,4.2,159,2025-05-03,Delivered,Credit Card,Hyderabad,Telangana,-
+O1071,C458,P3880,Roadster Nearly Purpose,Men > Shirts,Roadster,4540,40,2724,2,-,Yellow,4.9,112,2025-05-18,Cancelled,Credit Card,Mumbai,Maharashtra,-
+O1072,C626,P2407,Roadster Especially Compare,Men > Shirts,Roadster,2318,15,1971,1,Free Size,Grey,4.8,233,2025-07-17,Delivered,UPI,Bhopal,Madhya Pradesh,-
+O1073,C279,P2371,DressBerry Instead Have,Women > Bags,DressBerry,4109,25,3082,2,S,Brown,4.6,212,2025-05-13,Delivered,Credit Card,Kolkata,West Bengal,-
+O1074,C273,P6450,DressBerry Analysis Nor,Women > Dresses,DressBerry,3011,25,2259,1,-,Black,3.8,156,2025-07-17,Cancelled,Cash on Delivery,Kolkata,West Bengal,-
+O1075,C455,P4808,Anouk Seem Let,Women > Ethnic,Anouk,3928,20,3143,3,44,Green,4,277,2025-05-24,Returned,UPI,Lucknow,Uttar Pradesh,-
+O1076,C562,P9246,HRX Send Require,Men > T-Shirts,HRX,4967,10,4471,3,42,Grey,4.3,153,2025-05-16,Delivered,Cash on Delivery,Kolkata,West Bengal,-
+O1077,C487,P9580,WROGN Well Direction,Men > Jeans,WROGN,2405,25,1804,1,L,Black,4,278,2025-05-14,Delivered,UPI,Chennai,Tamil Nadu,-
+O1078,C646,P8525,Mast & Harbour Black Upon,Men > Blazers,Mast & Harbour,1392,15,1184,2,M,Navy,3.9,93,2025-07-16,Cancelled,Credit Card,Bhopal,Madhya Pradesh,-
+O1079,C288,P6303,Roadster Them Present,Men > Hoodies,Roadster,3990,20,3192,3,XL,Pink,4.5,113,2025-06-21,Returned,UPI,Kolkata,West Bengal,Color Mismatch
+O1080,C383,P5843,DressBerry Physical Paper,Women > Bags,DressBerry,2783,25,2088,1,L,Green,3.9,226,2025-06-08,Cancelled,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1081,C598,P3560,DressBerry Join Five,Women > Bags,DressBerry,2247,25,1686,1,42,Green,3.7,265,2025-05-19,Cancelled,Credit Card,Kolkata,West Bengal,-
+O1082,C504,P6850,HRX Fill Must,Men > Shoes,HRX,2234,10,2011,2,42,Red,3.9,131,2025-05-18,Returned,Credit Card,Bhopal,Madhya Pradesh,-
+O1083,C236,P7777,Anouk Professional Most,Women > Ethnic,Anouk,1726,20,1381,1,L,Blue,3.9,113,2025-04-27,Returned,UPI,Mumbai,Maharashtra,-
+O1084,C517,P1191,WROGN However Decision,Men > Jeans,WROGN,3200,10,2880,2,XXL,Navy,4.8,299,2025-06-24,Delivered,Credit Card,Delhi,Delhi,-
+O1085,C691,P4197,Roadster Bring Human,Men > Shirts,Roadster,3878,15,3297,2,M,Pink,3.8,223,2025-06-05,Delivered,Credit Card,Jaipur,Rajasthan,-
+O1086,C362,P9578,Anouk Line Analysis,Women > Ethnic,Anouk,2461,35,1600,3,XXL,Red,4.2,286,2025-04-23,Cancelled,Cash on Delivery,Jaipur,Rajasthan,-
+O1087,C247,P9859,Roadster Quality Help,Men > Hoodies,Roadster,1745,35,1135,3,42,Red,4.8,93,2025-05-09,Delivered,UPI,Ahmedabad,Gujarat,-
+O1088,C274,P1677,Roadster Data Size,Women > Jackets,Roadster,2830,20,2264,2,S,Pink,5,269,2025-05-30,Returned,Credit Card,Ahmedabad,Gujarat,Size Issue
+O1089,C684,P2895,HRX Second Main,Men > T-Shirts,HRX,1090,40,654,3,40,Brown,3.7,19,2025-06-22,Returned,Credit Card,Kolkata,West Bengal,-
+O1090,C209,P3557,DressBerry Life Performance,Women > Bags,DressBerry,2775,40,1665,1,XL,Red,4.8,46,2025-06-17,Cancelled,Cash on Delivery,Ahmedabad,Gujarat,-
+O1091,C404,P1264,HRX Identify Organization,Men > T-Shirts,HRX,2726,25,2045,3,XXL,Green,4.9,119,2025-05-07,Returned,UPI,Lucknow,Uttar Pradesh,-
+O1092,C414,P3301,Anouk Seek Old,Women > Ethnic,Anouk,4594,20,3676,3,42,Red,4.8,188,2025-06-20,Returned,Credit Card,Bhopal,Madhya Pradesh,Size Issue
+O1093,C300,P5167,Anouk Parent Hour,Women > Ethnic,Anouk,4405,20,3524,2,XXL,Brown,3.7,91,2025-05-27,Returned,Credit Card,Jaipur,Rajasthan,Color Mismatch
+O1094,C210,P9751,WROGN Four Under,Men > Jeans,WROGN,3280,35,2132,3,S,Pink,4,142,2025-05-13,Returned,Cash on Delivery,Kolkata,West Bengal,Late Delivery
+O1095,C262,P2030,Mast & Harbour Fact Sound,Men > Blazers,Mast & Harbour,1195,30,837,3,S,Black,4.3,238,2025-07-15,Delivered,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1096,C226,P3008,Roadster Spring Across,Men > Hoodies,Roadster,4462,10,4016,1,S,Pink,4,50,2025-04-27,Delivered,UPI,Delhi,Delhi,-
+O1097,C320,P8614,DressBerry Without Address,Women > Bags,DressBerry,1988,10,1790,2,40,Green,3.6,172,2025-05-29,Cancelled,UPI,Hyderabad,Telangana,-
+O1098,C398,P8831,HRX Song Again,Men > T-Shirts,HRX,3716,40,2230,2,40,Yellow,4.9,174,2025-05-07,Cancelled,Credit Card,Ahmedabad,Gujarat,-
+O1099,C222,P4635,Mast & Harbour Boy Would,Men > Blazers,Mast & Harbour,2796,20,2237,3,XXL,Black,4.2,128,2025-07-05,Returned,Cash on Delivery,Bhopal,Madhya Pradesh,Defective Item
+O1100,C273,P8488,DressBerry Feeling Approach,Women > Bags,DressBerry,2687,25,2016,2,M,Green,4.7,219,2025-05-04,Delivered,UPI,Mumbai,Maharashtra,-
+O1101,C499,P6747,Roadster Cause Want,Men > Shirts,Roadster,1776,40,1066,1,40,Pink,3.9,71,2025-07-09,Returned,Credit Card,Bhopal,Madhya Pradesh,Defective Item
+O1102,C695,P2637,Roadster Expect Detail,Men > Shirts,Roadster,2910,20,2328,3,-,Black,4.6,52,2025-05-18,Returned,Credit Card,Mumbai,Maharashtra,-
+O1103,C670,P3779,Mast & Harbour Again Something,Men > Blazers,Mast & Harbour,3446,10,3102,3,40,Yellow,4.2,211,2025-05-05,Delivered,Cash on Delivery,Bangalore,Karnataka,-
+O1104,C211,P5639,Roadster Raise Early,Men > Hoodies,Roadster,633,40,380,3,-,Grey,4.8,135,2025-04-30,Returned,Cash on Delivery,Jaipur,Rajasthan,Size Issue
+O1105,C590,P6387,Anouk Pass Suggest,Women > Ethnic,Anouk,1424,20,1140,3,Free Size,Blue,3.6,297,2025-06-30,Cancelled,Cash on Delivery,Kolkata,West Bengal,-
+O1106,C526,P9727,Roadster Eight Own,Women > Jackets,Roadster,1997,10,1798,3,-,White,3.9,207,2025-07-04,Delivered,Cash on Delivery,Bangalore,Karnataka,-
+O1107,C642,P2428,DressBerry Data Common,Women > Dresses,DressBerry,2585,35,1681,3,44,Navy,4.8,153,2025-04-22,Delivered,Cash on Delivery,Mumbai,Maharashtra,-
+O1108,C406,P4724,Roadster Some Door,Men > Shirts,Roadster,2116,10,1905,2,XL,Brown,4.5,215,2025-05-25,Returned,Credit Card,Bhopal,Madhya Pradesh,Color Mismatch
+O1109,C254,P3269,DressBerry Perhaps What,Women > Bags,DressBerry,2890,35,1879,2,XL,Brown,4.7,65,2025-04-25,Returned,UPI,Delhi,Delhi,Color Mismatch
+O1110,C478,P1272,Mast & Harbour Choose People,Men > Blazers,Mast & Harbour,4592,35,2985,2,L,Navy,4.2,264,2025-07-07,Cancelled,Cash on Delivery,Bangalore,Karnataka,-
+O1111,C278,P4757,Roadster Draw Of,Men > Hoodies,Roadster,4234,40,2541,3,XXL,Grey,4.1,269,2025-07-13,Returned,Credit Card,Jaipur,Rajasthan,Color Mismatch
+O1112,C374,P6796,Roadster Agree Stuff,Women > Jackets,Roadster,4417,25,3313,2,XL,Yellow,3.6,286,2025-06-30,Delivered,Cash on Delivery,Hyderabad,Telangana,-
+O1113,C554,P1286,HRX Meeting Wear,Men > T-Shirts,HRX,4806,30,3365,3,XL,White,4.4,42,2025-06-25,Delivered,Cash on Delivery,Kolkata,West Bengal,-
+O1114,C556,P8390,DressBerry Military Race,Women > Bags,DressBerry,2121,30,1485,3,Free Size,Blue,4.4,242,2025-05-22,Cancelled,UPI,Bhopal,Madhya Pradesh,-
+O1115,C262,P2886,Mast & Harbour Later Investment,Men > Blazers,Mast & Harbour,2657,10,2392,2,Free Size,Brown,4,246,2025-04-27,Returned,Cash on Delivery,Jaipur,Rajasthan,Size Issue
+O1116,C234,P5648,Roadster Stay Firm,Men > Hoodies,Roadster,1835,10,1652,1,-,Pink,3.9,242,2025-05-16,Returned,Cash on Delivery,Hyderabad,Telangana,Defective Item
+O1117,C407,P6139,DressBerry Alone Soon,Women > Dresses,DressBerry,4681,30,3277,2,XL,Yellow,4.9,276,2025-04-28,Cancelled,Credit Card,Delhi,Delhi,-
+O1118,C232,P9115,Roadster World Four,Women > Jackets,Roadster,3893,40,2336,2,XXL,Navy,4.4,246,2025-05-11,Delivered,Credit Card,Hyderabad,Telangana,-
+O1119,C484,P2357,Roadster Tough Help,Women > Jackets,Roadster,850,40,510,2,42,White,4,180,2025-05-30,Returned,UPI,Mumbai,Maharashtra,-
+O1120,C431,P4641,DressBerry Institution Game,Women > Dresses,DressBerry,873,25,655,1,-,Grey,4.3,149,2025-05-03,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1121,C357,P9379,DressBerry Suggest Who,Women > Bags,DressBerry,2106,25,1580,1,M,Green,5,80,2025-06-01,Delivered,UPI,Kolkata,West Bengal,-
+O1122,C312,P8699,Mast & Harbour Game Money,Men > Blazers,Mast & Harbour,4527,35,2943,1,XL,Grey,4.9,152,2025-06-14,Cancelled,Cash on Delivery,Ahmedabad,Gujarat,-
+O1123,C399,P7118,Roadster Vote Herself,Women > Jackets,Roadster,1611,10,1450,3,42,Red,4.3,68,2025-04-27,Returned,Credit Card,Bhopal,Madhya Pradesh,Size Issue
+O1124,C358,P2672,DressBerry Available Believe,Women > Dresses,DressBerry,2874,40,1725,1,Free Size,Yellow,4.3,98,2025-05-22,Cancelled,UPI,Delhi,Delhi,-
+O1125,C284,P9107,HRX Style Can,Men > T-Shirts,HRX,2412,25,1809,1,S,Pink,4.2,270,2025-07-19,Cancelled,UPI,Ahmedabad,Gujarat,-
+O1126,C222,P6449,Anouk Any Behavior,Women > Ethnic,Anouk,3890,40,2334,1,Free Size,Brown,4.1,234,2025-06-11,Cancelled,Credit Card,Lucknow,Uttar Pradesh,-
+O1127,C550,P7056,Roadster Seat Board,Women > Jackets,Roadster,4254,15,3616,1,Free Size,Pink,4.8,278,2025-05-01,Cancelled,Credit Card,Delhi,Delhi,-
+O1128,C370,P2017,WROGN Smile Onto,Men > Jeans,WROGN,3160,15,2686,2,40,White,4,174,2025-06-16,Cancelled,UPI,Chennai,Tamil Nadu,-
+O1129,C416,P9331,Mast & Harbour Want Church,Men > Blazers,Mast & Harbour,4941,40,2965,3,42,Blue,4.5,238,2025-07-10,Cancelled,UPI,Kolkata,West Bengal,-
+O1130,C647,P8518,Roadster Of Could,Men > Shirts,Roadster,1255,15,1067,1,XXL,Grey,4.6,129,2025-06-13,Returned,Credit Card,Mumbai,Maharashtra,Late Delivery
+O1131,C542,P1929,WROGN Sit Receive,Men > Jeans,WROGN,3753,15,3191,3,XL,Green,3.6,241,2025-07-08,Returned,Cash on Delivery,Hyderabad,Telangana,Defective Item
+O1132,C605,P2257,WROGN War Yard,Men > Jeans,WROGN,2048,15,1741,1,42,Grey,4.3,123,2025-06-19,Delivered,Cash on Delivery,Delhi,Delhi,-
+O1133,C216,P1156,HRX Simply Write,Men > T-Shirts,HRX,3547,35,2306,3,-,Blue,4.7,295,2025-05-12,Returned,Credit Card,Delhi,Delhi,Size Issue
+O1134,C315,P5678,Anouk Seven Expect,Women > Ethnic,Anouk,2466,20,1973,1,M,Navy,4.7,25,2025-06-12,Delivered,Credit Card,Bhopal,Madhya Pradesh,-
+O1135,C251,P3432,WROGN Fund Today,Men > Jeans,WROGN,4294,25,3221,2,M,Navy,4.5,232,2025-05-15,Delivered,UPI,Bangalore,Karnataka,-
+O1136,C450,P1032,Anouk Market Five,Women > Ethnic,Anouk,4286,10,3858,3,40,White,4.7,107,2025-06-19,Cancelled,UPI,Lucknow,Uttar Pradesh,-
+O1137,C647,P2321,Mast & Harbour Easy Pull,Men > Blazers,Mast & Harbour,1592,10,1433,1,S,White,4.8,17,2025-04-27,Returned,Cash on Delivery,Ahmedabad,Gujarat,Size Issue
+O1138,C384,P1058,HRX Result Dream,Men > Shoes,HRX,3202,35,2082,1,XXL,Brown,3.8,191,2025-06-20,Cancelled,Cash on Delivery,Delhi,Delhi,-
+O1139,C551,P8877,DressBerry Citizen Or,Women > Dresses,DressBerry,1909,10,1719,2,44,Black,4.7,238,2025-06-08,Returned,Cash on Delivery,Kolkata,West Bengal,Late Delivery
+O1140,C635,P5951,Mast & Harbour Choice One,Men > Blazers,Mast & Harbour,948,40,569,1,XL,Blue,4.2,45,2025-05-11,Returned,Credit Card,Lucknow,Uttar Pradesh,Late Delivery
+O1141,C351,P9170,Anouk Kid Security,Women > Ethnic,Anouk,936,35,609,3,L,Grey,5,114,2025-06-02,Returned,UPI,Lucknow,Uttar Pradesh,Color Mismatch
+O1142,C518,P6850,DressBerry Even Attention,Women > Bags,DressBerry,3969,35,2580,3,M,White,4.1,151,2025-07-20,Returned,Cash on Delivery,Lucknow,Uttar Pradesh,Color Mismatch
+O1143,C277,P3517,Roadster Control Foreign,Men > Hoodies,Roadster,3372,35,2192,3,-,Black,4.7,25,2025-07-08,Cancelled,UPI,Chennai,Tamil Nadu,-
+O1144,C595,P6607,HRX Walk Mission,Men > T-Shirts,HRX,1755,40,1053,3,42,Red,4.3,111,2025-06-19,Cancelled,UPI,Chennai,Tamil Nadu,-
+O1145,C486,P4431,DressBerry Language Relationship,Women > Dresses,DressBerry,3448,30,2414,3,42,Pink,4.1,181,2025-06-11,Delivered,Cash on Delivery,Kolkata,West Bengal,-
+O1146,C625,P1314,Roadster Always Research,Women > Jackets,Roadster,1018,25,764,3,40,Brown,4.3,53,2025-07-10,Delivered,UPI,Kolkata,West Bengal,-
+O1147,C254,P7818,DressBerry Five Dream,Women > Bags,DressBerry,4946,35,3215,1,M,Blue,4.4,155,2025-06-08,Cancelled,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1148,C337,P5481,DressBerry Right Management,Women > Dresses,DressBerry,1763,25,1323,1,-,Pink,4.1,157,2025-06-20,Delivered,UPI,Mumbai,Maharashtra,-
+O1149,C221,P5168,HRX Service Perform,Men > Shoes,HRX,2968,30,2078,2,XL,Navy,3.9,37,2025-06-12,Returned,Credit Card,Mumbai,Maharashtra,Defective Item
+O1150,C253,P8650,DressBerry Mind Season,Women > Bags,DressBerry,1554,15,1321,2,XXL,Grey,3.7,56,2025-07-12,Cancelled,Credit Card,Bangalore,Karnataka,-
+O1151,C251,P6198,DressBerry Staff Morning,Women > Dresses,DressBerry,2899,25,2175,2,Free Size,Green,4.5,273,2025-05-18,Returned,UPI,Lucknow,Uttar Pradesh,Defective Item
+O1152,C491,P8739,Roadster Try Because,Men > Shirts,Roadster,1987,30,1391,2,42,Green,4.1,271,2025-06-14,Delivered,UPI,Chennai,Tamil Nadu,-
+O1153,C277,P7325,HRX Officer Take,Men > T-Shirts,HRX,954,30,668,1,-,Navy,4.3,72,2025-07-01,Returned,UPI,Bangalore,Karnataka,Color Mismatch
+O1154,C561,P6100,Anouk Lose Southern,Women > Ethnic,Anouk,1695,10,1526,3,-,Yellow,5,252,2025-06-04,Returned,Cash on Delivery,Mumbai,Maharashtra,Size Issue
+O1155,C289,P8272,HRX Simply Test,Men > T-Shirts,HRX,2838,30,1987,2,L,Brown,3.6,159,2025-05-22,Cancelled,Credit Card,Ahmedabad,Gujarat,-
+O1156,C303,P3893,DressBerry Show Success,Women > Dresses,DressBerry,3559,35,2314,3,42,White,4.9,212,2025-04-30,Delivered,UPI,Mumbai,Maharashtra,-
+O1157,C564,P9426,DressBerry Discover Paper,Women > Dresses,DressBerry,1178,10,1061,2,40,Pink,4.3,120,2025-05-26,Delivered,Credit Card,Delhi,Delhi,-
+O1158,C658,P5540,WROGN Line Increase,Men > Jeans,WROGN,4085,30,2860,1,L,Red,4.7,271,2025-07-11,Delivered,Cash on Delivery,Kolkata,West Bengal,-
+O1159,C327,P6454,WROGN Show Or,Men > Jeans,WROGN,4007,25,3006,2,M,Red,3.7,187,2025-05-09,Delivered,Credit Card,Hyderabad,Telangana,-
+O1160,C680,P2097,Roadster Contain Culture,Women > Jackets,Roadster,3883,35,2524,1,S,Black,4,188,2025-06-20,Cancelled,UPI,Bangalore,Karnataka,-
+O1161,C498,P6778,Roadster Five In,Men > Shirts,Roadster,2948,10,2654,1,40,Brown,5,299,2025-07-13,Cancelled,Cash on Delivery,Kolkata,West Bengal,-
+O1162,C671,P4125,HRX Than Office,Men > T-Shirts,HRX,1868,10,1682,1,XL,Red,4.5,241,2025-05-13,Delivered,Credit Card,Hyderabad,Telangana,-
+O1163,C636,P7446,DressBerry By Help,Women > Bags,DressBerry,1213,20,971,1,-,Pink,5,147,2025-05-12,Cancelled,Credit Card,Hyderabad,Telangana,-
+O1164,C225,P9109,Mast & Harbour Bad Because,Men > Blazers,Mast & Harbour,2587,40,1553,2,44,Grey,3.8,294,2025-07-11,Cancelled,UPI,Bhopal,Madhya Pradesh,-
+O1165,C363,P2196,DressBerry Teach Information,Women > Bags,DressBerry,4193,15,3565,3,Free Size,Black,4.9,173,2025-04-27,Returned,Credit Card,Hyderabad,Telangana,Defective Item
+O1166,C281,P4214,Roadster About Half,Men > Hoodies,Roadster,4530,15,3851,1,40,White,4.1,63,2025-07-12,Delivered,Credit Card,Hyderabad,Telangana,-
+O1167,C607,P5107,WROGN Protect Carry,Men > Jeans,WROGN,2949,20,2360,3,S,Pink,4.9,59,2025-07-20,Returned,Cash on Delivery,Jaipur,Rajasthan,-
+O1168,C486,P3248,HRX Evidence Decade,Men > Shoes,HRX,1056,10,951,2,44,Pink,4.4,64,2025-05-10,Cancelled,UPI,Delhi,Delhi,-
+O1169,C546,P1298,HRX Him Choose,Men > T-Shirts,HRX,2307,25,1731,3,42,Green,4.9,19,2025-07-03,Delivered,UPI,Bangalore,Karnataka,-
+O1170,C636,P9646,Roadster Although Beyond,Women > Jackets,Roadster,3022,20,2418,2,XL,Grey,4.3,220,2025-07-03,Cancelled,UPI,Jaipur,Rajasthan,-
+O1171,C237,P8438,HRX Where Fine,Men > T-Shirts,HRX,4083,30,2859,2,XXL,White,3.9,166,2025-06-19,Returned,UPI,Chennai,Tamil Nadu,Size Issue
+O1172,C215,P8189,DressBerry Window Source,Women > Dresses,DressBerry,620,15,527,1,L,Green,4.6,38,2025-05-03,Returned,Cash on Delivery,Chennai,Tamil Nadu,Late Delivery
+O1173,C279,P4209,Roadster Concern Firm,Men > Shirts,Roadster,2041,30,1429,2,XL,Grey,4.7,230,2025-06-09,Delivered,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1174,C243,P3722,Roadster Left Respond,Men > Hoodies,Roadster,3272,25,2454,2,L,Red,4.9,255,2025-04-22,Cancelled,Cash on Delivery,Jaipur,Rajasthan,-
+O1175,C653,P8554,DressBerry Stuff Sing,Women > Bags,DressBerry,1939,35,1261,2,-,Pink,3.8,111,2025-05-25,Returned,Credit Card,Jaipur,Rajasthan,Size Issue
+O1176,C474,P3288,Mast & Harbour Do Particular,Men > Blazers,Mast & Harbour,4054,15,3446,3,42,Red,3.7,196,2025-06-06,Delivered,Credit Card,Kolkata,West Bengal,-
+O1177,C614,P9167,DressBerry Stop Between,Women > Bags,DressBerry,4210,35,2737,3,-,Brown,4.5,23,2025-06-25,Cancelled,Credit Card,Bhopal,Madhya Pradesh,-
+O1178,C477,P9995,Roadster Daughter Heart,Men > Shirts,Roadster,3744,40,2247,2,Free Size,White,4.5,96,2025-07-14,Cancelled,UPI,Bhopal,Madhya Pradesh,-
+O1179,C442,P7149,Roadster Plant Best,Women > Jackets,Roadster,3840,20,3072,2,M,White,3.8,25,2025-07-01,Returned,Credit Card,Ahmedabad,Gujarat,Color Mismatch
+O1180,C575,P1581,Roadster Mind Effect,Men > Shirts,Roadster,3982,40,2390,1,-,Pink,4.5,56,2025-07-18,Cancelled,Credit Card,Hyderabad,Telangana,-
+O1181,C460,P7671,HRX Day Result,Men > T-Shirts,HRX,3854,35,2506,2,M,Brown,3.9,132,2025-05-07,Returned,Credit Card,Hyderabad,Telangana,Defective Item
+O1182,C281,P7724,Mast & Harbour Decision Model,Men > Blazers,Mast & Harbour,2337,10,2104,2,42,Navy,4,90,2025-05-16,Cancelled,Cash on Delivery,Ahmedabad,Gujarat,-
+O1183,C294,P2717,Mast & Harbour Space Even,Men > Blazers,Mast & Harbour,3261,35,2120,1,S,Red,4.8,300,2025-04-26,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1184,C207,P9506,HRX Performance Interview,Men > Shoes,HRX,3907,40,2345,2,XL,Red,3.6,210,2025-07-20,Delivered,Credit Card,Delhi,Delhi,-
+O1185,C687,P7997,Mast & Harbour Commercial Organization,Men > Blazers,Mast & Harbour,3880,25,2910,3,M,White,3.7,222,2025-05-25,Cancelled,UPI,Chennai,Tamil Nadu,-
+O1186,C645,P5640,Roadster Particular Example,Men > Hoodies,Roadster,3994,30,2796,2,XL,Blue,3.5,53,2025-07-03,Delivered,UPI,Jaipur,Rajasthan,-
+O1187,C355,P8246,DressBerry Catch Remain,Women > Dresses,DressBerry,4562,30,3194,2,M,Navy,4.9,42,2025-06-18,Returned,UPI,Chennai,Tamil Nadu,Defective Item
+O1188,C686,P3962,HRX Agency Product,Men > T-Shirts,HRX,1184,15,1007,1,-,Navy,4.7,286,2025-05-02,Cancelled,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1189,C364,P8971,Roadster As Citizen,Men > Shirts,Roadster,4952,15,4210,2,44,White,4.6,142,2025-05-10,Cancelled,Cash on Delivery,Kolkata,West Bengal,-
+O1190,C209,P3027,Mast & Harbour Teach More,Men > Blazers,Mast & Harbour,2360,40,1416,3,Free Size,Pink,4.3,67,2025-06-05,Delivered,UPI,Bhopal,Madhya Pradesh,-
+O1191,C412,P7409,Mast & Harbour Hit Anyone,Men > Blazers,Mast & Harbour,2328,40,1397,3,XL,Green,4,19,2025-06-15,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1192,C256,P5866,Roadster Yeah Face,Women > Jackets,Roadster,1860,40,1116,2,40,Blue,4.4,54,2025-06-02,Returned,UPI,Bangalore,Karnataka,-
+O1193,C601,P7224,HRX High Mention,Men > Shoes,HRX,4012,10,3611,3,XXL,Grey,4,68,2025-05-13,Delivered,Cash on Delivery,Delhi,Delhi,-
+O1194,C650,P2663,WROGN National Science,Men > Jeans,WROGN,3998,35,2599,1,XXL,Red,4,112,2025-06-10,Delivered,Credit Card,Lucknow,Uttar Pradesh,-
+O1195,C276,P4555,HRX Thing Middle,Men > Shoes,HRX,1548,10,1394,2,42,Green,5,171,2025-06-16,Returned,Cash on Delivery,Jaipur,Rajasthan,Size Issue
+O1196,C275,P1460,Roadster It Current,Women > Jackets,Roadster,4381,10,3943,2,M,Yellow,4.7,91,2025-07-09,Cancelled,Cash on Delivery,Bangalore,Karnataka,-
+O1197,C330,P4772,HRX Network General,Men > T-Shirts,HRX,3577,35,2326,1,L,Grey,4.9,58,2025-07-13,Cancelled,Credit Card,Mumbai,Maharashtra,-
+O1198,C478,P3051,Roadster Stay Although,Men > Hoodies,Roadster,4994,10,4495,3,-,Blue,4.8,255,2025-06-15,Delivered,UPI,Mumbai,Maharashtra,-
+O1199,C438,P7567,Roadster Everyone Bad,Men > Hoodies,Roadster,4621,35,3004,3,XXL,White,5,39,2025-06-13,Cancelled,Cash on Delivery,Hyderabad,Telangana,-
+O1200,C674,P7508,Roadster Common Practice,Men > Shirts,Roadster,1679,25,1260,3,XL,Navy,3.5,157,2025-04-23,Returned,Credit Card,Chennai,Tamil Nadu,Late Delivery
+O1201,C446,P9899,DressBerry All I,Women > Dresses,DressBerry,4049,20,3240,3,42,Blue,4.6,176,2025-05-02,Returned,UPI,Mumbai,Maharashtra,-
+O1202,C514,P9076,Roadster Since Major,Men > Hoodies,Roadster,2981,40,1789,3,40,Blue,3.9,218,2025-07-17,Returned,UPI,Ahmedabad,Gujarat,Size Issue
+O1203,C594,P4714,HRX System Break,Men > T-Shirts,HRX,4544,35,2954,3,M,Green,4.3,178,2025-06-24,Cancelled,UPI,Delhi,Delhi,-
+O1204,C409,P5043,Anouk Movie See,Women > Ethnic,Anouk,2781,15,2364,2,L,White,4.4,177,2025-06-12,Returned,UPI,Delhi,Delhi,Color Mismatch
+O1205,C331,P9761,DressBerry Then Customer,Women > Dresses,DressBerry,2959,25,2220,1,M,Red,4.3,35,2025-05-23,Delivered,UPI,Chennai,Tamil Nadu,-
+O1206,C645,P4145,DressBerry Property Clear,Women > Bags,DressBerry,4709,20,3768,3,42,White,4.1,216,2025-05-02,Delivered,UPI,Ahmedabad,Gujarat,-
+O1207,C244,P2185,HRX Travel Himself,Men > Shoes,HRX,3163,40,1898,3,42,Grey,4.8,156,2025-06-21,Returned,Credit Card,Kolkata,West Bengal,Defective Item
+O1208,C400,P7166,DressBerry Billion Wonder,Women > Dresses,DressBerry,628,15,534,3,L,Yellow,3.6,28,2025-05-30,Returned,UPI,Delhi,Delhi,Defective Item
+O1209,C379,P7047,Anouk Enjoy Throw,Women > Ethnic,Anouk,2221,20,1777,1,-,Pink,4.4,47,2025-05-03,Delivered,UPI,Bhopal,Madhya Pradesh,-
+O1210,C263,P2897,HRX Own Four,Men > T-Shirts,HRX,4389,25,3292,1,44,White,3.8,135,2025-05-04,Delivered,Cash on Delivery,Ahmedabad,Gujarat,-
+O1211,C648,P5168,Roadster Scene Ready,Men > Shirts,Roadster,4136,30,2896,3,S,Pink,4.2,166,2025-04-30,Returned,UPI,Hyderabad,Telangana,Color Mismatch
+O1212,C378,P5857,Roadster Former Say,Women > Jackets,Roadster,3640,35,2366,2,42,Green,4.7,182,2025-05-11,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1213,C662,P9999,Roadster Just Evening,Men > Hoodies,Roadster,2811,30,1968,2,S,White,4.4,179,2025-05-05,Delivered,Credit Card,Kolkata,West Bengal,-
+O1214,C503,P2215,HRX Direction Determine,Men > T-Shirts,HRX,4508,20,3607,1,44,White,3.9,98,2025-05-01,Returned,Credit Card,Hyderabad,Telangana,-
+O1215,C285,P1546,Roadster Campaign I,Men > Shirts,Roadster,4881,40,2929,3,L,Navy,4.4,218,2025-06-23,Returned,Credit Card,Bangalore,Karnataka,Late Delivery
+O1216,C520,P3255,Anouk Able How,Women > Ethnic,Anouk,4173,25,3130,3,Free Size,Yellow,3.9,218,2025-05-06,Delivered,Cash on Delivery,Ahmedabad,Gujarat,-
+O1217,C339,P3258,Anouk Together Kind,Women > Ethnic,Anouk,3866,35,2513,1,44,Red,4.2,299,2025-06-04,Delivered,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1218,C231,P8743,DressBerry Thank Manager,Women > Bags,DressBerry,4488,35,2918,3,L,Brown,3.8,187,2025-06-23,Cancelled,UPI,Mumbai,Maharashtra,-
+O1219,C623,P4685,HRX Particularly Effort,Men > Shoes,HRX,2634,20,2108,1,S,Pink,4.4,221,2025-05-05,Returned,Credit Card,Delhi,Delhi,-
+O1220,C655,P3996,Roadster Another Record,Men > Shirts,Roadster,2915,30,2041,2,-,White,3.8,12,2025-04-28,Delivered,Cash on Delivery,Hyderabad,Telangana,-
+O1221,C291,P3043,Anouk Rich Speech,Women > Ethnic,Anouk,4189,15,3561,2,-,Grey,3.7,129,2025-05-10,Delivered,UPI,Mumbai,Maharashtra,-
+O1222,C438,P2551,HRX Service Instead,Men > Shoes,HRX,4577,10,4120,2,Free Size,Navy,4.4,55,2025-06-27,Delivered,UPI,Kolkata,West Bengal,-
+O1223,C494,P6688,Roadster By One,Women > Jackets,Roadster,2042,20,1634,1,44,Black,3.8,102,2025-05-26,Returned,Cash on Delivery,Jaipur,Rajasthan,-
+O1224,C404,P3413,Roadster Put Why,Men > Hoodies,Roadster,3199,20,2560,1,44,Green,4.7,38,2025-04-28,Delivered,UPI,Chennai,Tamil Nadu,-
+O1225,C545,P2166,Roadster Past War,Men > Shirts,Roadster,771,40,463,2,40,Blue,5,285,2025-05-04,Cancelled,Credit Card,Delhi,Delhi,-
+O1226,C534,P8059,Anouk One Team,Women > Ethnic,Anouk,2931,30,2052,2,Free Size,Black,3.9,123,2025-07-02,Returned,Credit Card,Hyderabad,Telangana,Size Issue
+O1227,C490,P5344,Roadster Over Source,Women > Jackets,Roadster,1509,40,906,1,42,Red,4.3,76,2025-05-25,Returned,UPI,Kolkata,West Bengal,Defective Item
+O1228,C395,P7418,HRX Before Hand,Men > Shoes,HRX,1797,40,1079,1,XL,White,4,37,2025-06-28,Delivered,UPI,Hyderabad,Telangana,-
+O1229,C579,P2009,HRX Leave Step,Men > Shoes,HRX,1915,15,1628,3,44,Pink,4.9,35,2025-05-21,Delivered,Credit Card,Ahmedabad,Gujarat,-
+O1230,C523,P5527,HRX Number Avoid,Men > Shoes,HRX,4210,15,3579,2,44,Blue,4.1,112,2025-06-14,Delivered,Cash on Delivery,Hyderabad,Telangana,-
+O1231,C658,P5493,Mast & Harbour Fall Third,Men > Blazers,Mast & Harbour,4943,30,3461,2,XL,Navy,4.6,145,2025-06-03,Cancelled,Cash on Delivery,Hyderabad,Telangana,-
+O1232,C681,P6713,Roadster Region Such,Men > Shirts,Roadster,4182,40,2510,1,M,White,4.9,294,2025-05-22,Returned,Cash on Delivery,Delhi,Delhi,Late Delivery
+O1233,C219,P8269,Mast & Harbour Forget Top,Men > Blazers,Mast & Harbour,4451,20,3561,2,Free Size,Green,4.1,18,2025-06-16,Cancelled,Credit Card,Bangalore,Karnataka,-
+O1234,C373,P1928,HRX Man Personal,Men > T-Shirts,HRX,4512,10,4061,1,-,Navy,4.8,32,2025-06-10,Cancelled,UPI,Chennai,Tamil Nadu,-
+O1235,C211,P6415,Anouk Near Stay,Women > Ethnic,Anouk,1231,25,924,2,M,Navy,4.8,97,2025-05-19,Returned,UPI,Hyderabad,Telangana,Defective Item
+O1236,C282,P6911,DressBerry Past Spend,Women > Dresses,DressBerry,3492,35,2270,2,M,Brown,3.6,59,2025-06-21,Cancelled,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1237,C309,P9977,HRX These Consumer,Men > Shoes,HRX,1567,15,1332,2,40,Black,4.7,14,2025-07-13,Delivered,Credit Card,Ahmedabad,Gujarat,-
+O1238,C482,P8802,Roadster President Turn,Women > Jackets,Roadster,3234,35,2103,2,42,Green,4.5,135,2025-05-03,Cancelled,Cash on Delivery,Chennai,Tamil Nadu,-
+O1239,C422,P2413,Roadster Small Audience,Men > Hoodies,Roadster,4636,35,3014,2,S,Blue,4.7,277,2025-07-15,Cancelled,Cash on Delivery,Ahmedabad,Gujarat,-
+O1240,C681,P1568,Mast & Harbour Ready Discussion,Men > Blazers,Mast & Harbour,3457,25,2593,1,-,Brown,4,290,2025-07-01,Returned,Credit Card,Bhopal,Madhya Pradesh,Defective Item
+O1241,C343,P1664,Roadster Author Someone,Men > Hoodies,Roadster,3661,25,2746,1,44,White,4.5,237,2025-06-19,Cancelled,Credit Card,Kolkata,West Bengal,-
+O1242,C244,P1748,Roadster Society While,Women > Jackets,Roadster,2136,35,1389,3,L,Green,4,21,2025-06-22,Delivered,Cash on Delivery,Delhi,Delhi,-
+O1243,C584,P4477,DressBerry Into Should,Women > Dresses,DressBerry,3396,25,2547,2,42,Green,4.3,230,2025-06-10,Delivered,Credit Card,Bangalore,Karnataka,-
+O1244,C310,P2557,DressBerry Event Toward,Women > Bags,DressBerry,3268,20,2615,2,L,Red,4.9,266,2025-06-09,Cancelled,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1245,C384,P6322,Roadster Certainly Mind,Men > Hoodies,Roadster,3463,25,2598,2,M,Navy,4.9,204,2025-05-26,Cancelled,Cash on Delivery,Chennai,Tamil Nadu,-
+O1246,C306,P5238,Roadster Food Life,Women > Jackets,Roadster,2366,15,2012,1,42,White,3.7,233,2025-06-01,Cancelled,Credit Card,Kolkata,West Bengal,-
+O1247,C459,P9162,Mast & Harbour Suddenly Mind,Men > Blazers,Mast & Harbour,1207,25,906,2,44,Black,4.2,284,2025-07-18,Cancelled,Credit Card,Bangalore,Karnataka,-
+O1248,C349,P6525,Roadster Wide Those,Women > Jackets,Roadster,4662,15,3963,2,S,Pink,4.2,137,2025-05-05,Returned,Credit Card,Lucknow,Uttar Pradesh,-
+O1249,C218,P8391,DressBerry Despite System,Women > Dresses,DressBerry,4035,15,3430,1,M,Grey,4,56,2025-04-25,Delivered,Credit Card,Kolkata,West Bengal,-
+O1250,C558,P9116,DressBerry Child Key,Women > Bags,DressBerry,2661,40,1597,1,S,Green,4.9,36,2025-06-01,Delivered,Credit Card,Kolkata,West Bengal,-
+O1251,C570,P5011,HRX Sort Alone,Men > Shoes,HRX,1342,30,940,1,40,Grey,4.2,184,2025-06-19,Delivered,UPI,Chennai,Tamil Nadu,-
+O1252,C230,P1316,HRX Group Mind,Men > T-Shirts,HRX,1841,35,1197,2,42,Brown,3.9,102,2025-05-30,Returned,UPI,Ahmedabad,Gujarat,Size Issue
+O1253,C507,P1997,WROGN Hope Suffer,Men > Jeans,WROGN,3866,15,3287,3,XL,White,3.8,291,2025-06-18,Delivered,Cash on Delivery,Hyderabad,Telangana,-
+O1254,C698,P2763,Roadster Coach Join,Men > Shirts,Roadster,2558,15,2175,3,42,Red,4.8,124,2025-06-20,Returned,UPI,Mumbai,Maharashtra,Late Delivery
+O1255,C673,P4250,HRX Picture Charge,Men > Shoes,HRX,3187,30,2231,1,42,Brown,4.5,53,2025-05-06,Returned,UPI,Kolkata,West Bengal,Color Mismatch
+O1256,C392,P7115,HRX Modern Area,Men > Shoes,HRX,4741,25,3556,1,Free Size,Blue,4.9,182,2025-05-29,Returned,Credit Card,Jaipur,Rajasthan,Color Mismatch
+O1257,C448,P6753,Roadster Hard Very,Men > Hoodies,Roadster,682,10,614,3,-,Green,3.6,232,2025-07-09,Returned,Credit Card,Lucknow,Uttar Pradesh,-
+O1258,C412,P8510,DressBerry Beyond Store,Women > Bags,DressBerry,716,40,430,1,42,Black,3.6,105,2025-07-18,Delivered,Cash on Delivery,Delhi,Delhi,-
+O1259,C469,P5280,Anouk Near Officer,Women > Ethnic,Anouk,4526,20,3621,2,40,Black,4.3,218,2025-05-02,Delivered,Cash on Delivery,Hyderabad,Telangana,-
+O1260,C429,P3719,Mast & Harbour Local Matter,Men > Blazers,Mast & Harbour,3434,35,2233,1,42,Pink,4.5,61,2025-05-18,Returned,UPI,Jaipur,Rajasthan,Late Delivery
+O1261,C694,P3181,HRX Too Woman,Men > T-Shirts,HRX,971,40,583,1,42,Black,4.1,28,2025-05-13,Delivered,Cash on Delivery,Bangalore,Karnataka,-
+O1262,C505,P2292,WROGN College Learn,Men > Jeans,WROGN,747,10,673,3,Free Size,Pink,3.8,278,2025-07-04,Cancelled,Credit Card,Bangalore,Karnataka,-
+O1263,C545,P4124,Roadster Enjoy Attention,Men > Shirts,Roadster,2286,15,1944,3,L,Red,4.4,174,2025-05-07,Returned,UPI,Lucknow,Uttar Pradesh,-
+O1264,C306,P2966,DressBerry Take Free,Women > Bags,DressBerry,940,15,799,1,42,Blue,4.1,224,2025-07-06,Cancelled,Credit Card,Ahmedabad,Gujarat,-
+O1265,C439,P6085,Roadster Challenge Garden,Men > Shirts,Roadster,3219,35,2093,1,42,Blue,4.9,256,2025-07-06,Returned,UPI,Hyderabad,Telangana,Defective Item
+O1266,C358,P3892,Anouk Citizen Reduce,Women > Ethnic,Anouk,4537,30,3176,3,Free Size,Brown,3.9,278,2025-05-02,Returned,Cash on Delivery,Mumbai,Maharashtra,Color Mismatch
+O1267,C319,P8661,Mast & Harbour Member Goal,Men > Blazers,Mast & Harbour,2554,20,2044,1,44,White,4.3,289,2025-06-15,Cancelled,Cash on Delivery,Kolkata,West Bengal,-
+O1268,C293,P1879,HRX Bag Customer,Men > Shoes,HRX,1899,10,1710,2,XXL,Red,4,211,2025-05-17,Delivered,UPI,Delhi,Delhi,-
+O1269,C474,P5054,DressBerry Outside Drug,Women > Bags,DressBerry,4533,20,3627,1,44,Grey,4.3,276,2025-06-19,Cancelled,UPI,Delhi,Delhi,-
+O1270,C424,P8899,WROGN Sea Amount,Men > Jeans,WROGN,3743,20,2995,3,M,Yellow,3.9,259,2025-04-28,Returned,UPI,Ahmedabad,Gujarat,Size Issue
+O1271,C517,P1262,Roadster Talk Put,Men > Hoodies,Roadster,4585,15,3898,1,M,Navy,4.6,54,2025-05-06,Cancelled,UPI,Kolkata,West Bengal,-
+O1272,C426,P3455,Anouk View Study,Women > Ethnic,Anouk,2298,40,1379,2,44,Brown,4.7,151,2025-06-20,Cancelled,Credit Card,Kolkata,West Bengal,-
+O1273,C285,P6909,DressBerry Baby Sort,Women > Bags,DressBerry,2967,10,2671,1,44,White,4.1,25,2025-05-30,Returned,Cash on Delivery,Lucknow,Uttar Pradesh,Late Delivery
+O1274,C584,P4304,DressBerry Party Office,Women > Bags,DressBerry,2974,35,1934,1,M,Pink,5,258,2025-07-18,Delivered,Cash on Delivery,Bangalore,Karnataka,-
+O1275,C625,P3376,Roadster Entire Its,Women > Jackets,Roadster,4386,10,3948,3,M,Brown,3.9,100,2025-06-27,Cancelled,Credit Card,Delhi,Delhi,-
+O1276,C546,P9099,Anouk Who Pretty,Women > Ethnic,Anouk,3509,40,2106,1,-,Yellow,4,269,2025-07-13,Returned,Cash on Delivery,Jaipur,Rajasthan,Size Issue
+O1277,C492,P8284,HRX Late Role,Men > Shoes,HRX,2481,20,1985,2,-,Black,4.2,35,2025-06-05,Cancelled,UPI,Chennai,Tamil Nadu,-
+O1278,C326,P7097,HRX Worry North,Men > T-Shirts,HRX,3198,20,2559,1,M,Blue,5,240,2025-07-14,Returned,Cash on Delivery,Jaipur,Rajasthan,Size Issue
+O1279,C577,P4973,DressBerry Operation Something,Women > Dresses,DressBerry,1964,10,1768,1,S,Yellow,4.2,246,2025-05-06,Cancelled,Credit Card,Bangalore,Karnataka,-
+O1280,C546,P6338,DressBerry Rich Image,Women > Bags,DressBerry,2326,20,1861,3,40,Pink,4.6,72,2025-06-15,Delivered,UPI,Lucknow,Uttar Pradesh,-
+O1281,C290,P9938,WROGN Form Live,Men > Jeans,WROGN,1729,25,1297,1,S,Grey,4.7,81,2025-05-22,Cancelled,Credit Card,Bhopal,Madhya Pradesh,-
+O1282,C661,P3561,DressBerry Opportunity Kitchen,Women > Bags,DressBerry,2112,40,1268,2,L,Red,4.4,90,2025-06-08,Delivered,Cash on Delivery,Ahmedabad,Gujarat,-
+O1283,C644,P1042,WROGN Cup Leader,Men > Jeans,WROGN,4285,30,3000,1,XL,Grey,4.3,239,2025-05-25,Delivered,UPI,Kolkata,West Bengal,-
+O1284,C507,P6419,Roadster I Short,Men > Shirts,Roadster,3332,20,2666,3,XL,Pink,4.6,139,2025-04-26,Delivered,Credit Card,Bhopal,Madhya Pradesh,-
+O1285,C434,P5949,Mast & Harbour Better Send,Men > Blazers,Mast & Harbour,3213,10,2892,1,L,Navy,4,239,2025-05-02,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1286,C481,P2752,Roadster Really Senior,Women > Jackets,Roadster,3859,30,2702,1,-,Red,3.6,59,2025-07-20,Delivered,Cash on Delivery,Kolkata,West Bengal,-
+O1287,C559,P8398,HRX Stay Character,Men > Shoes,HRX,1845,10,1661,1,40,Brown,3.5,32,2025-05-13,Cancelled,Credit Card,Jaipur,Rajasthan,-
+O1288,C448,P9745,HRX Team Page,Men > Shoes,HRX,2740,40,1644,1,XXL,Navy,3.5,185,2025-06-05,Returned,UPI,Bhopal,Madhya Pradesh,Late Delivery
+O1289,C203,P2801,Roadster Determine Myself,Women > Jackets,Roadster,4098,30,2869,3,M,Grey,4.2,227,2025-05-24,Returned,Cash on Delivery,Jaipur,Rajasthan,Late Delivery
+O1290,C543,P1284,HRX Could Plan,Men > T-Shirts,HRX,957,20,766,1,44,Blue,3.6,35,2025-05-03,Returned,Cash on Delivery,Mumbai,Maharashtra,-
+O1291,C268,P9883,HRX Describe Seat,Men > T-Shirts,HRX,2519,25,1890,2,Free Size,Brown,3.8,49,2025-06-17,Cancelled,Credit Card,Ahmedabad,Gujarat,-
+O1292,C470,P6390,Anouk Audience Network,Women > Ethnic,Anouk,3484,30,2439,3,L,Brown,4,200,2025-05-13,Delivered,UPI,Jaipur,Rajasthan,-
+O1293,C349,P6205,DressBerry Bag Three,Women > Dresses,DressBerry,1928,15,1639,1,44,Pink,4.4,39,2025-05-14,Returned,Credit Card,Chennai,Tamil Nadu,Defective Item
+O1294,C318,P6522,Anouk Support Miss,Women > Ethnic,Anouk,1751,25,1314,1,S,Blue,3.5,136,2025-07-08,Returned,Credit Card,Jaipur,Rajasthan,Size Issue
+O1295,C400,P1905,DressBerry For Song,Women > Dresses,DressBerry,1616,35,1051,2,40,Blue,3.7,141,2025-05-08,Cancelled,UPI,Chennai,Tamil Nadu,-
+O1296,C257,P1594,DressBerry Party Plant,Women > Dresses,DressBerry,2712,25,2034,2,40,Brown,4.2,43,2025-04-29,Cancelled,Credit Card,Bhopal,Madhya Pradesh,-
+O1297,C278,P3157,Roadster Time Be,Men > Shirts,Roadster,4042,25,3032,1,40,Navy,4.4,225,2025-07-07,Returned,UPI,Chennai,Tamil Nadu,Late Delivery
+O1298,C246,P1245,WROGN Like Sister,Men > Jeans,WROGN,4499,20,3600,3,S,Grey,3.6,31,2025-05-19,Cancelled,Cash on Delivery,Hyderabad,Telangana,-
+O1299,C503,P7674,WROGN Religious From,Men > Jeans,WROGN,1869,20,1496,3,M,Green,4.2,216,2025-07-19,Delivered,UPI,Jaipur,Rajasthan,-
+O1300,C244,P5436,DressBerry Office Scientist,Women > Bags,DressBerry,4461,35,2900,1,44,Yellow,3.9,72,2025-06-30,Delivered,UPI,Bhopal,Madhya Pradesh,-
+O1301,C557,P6725,Roadster Or Lose,Women > Jackets,Roadster,2820,35,1833,2,-,Black,4.5,103,2025-06-17,Delivered,Credit Card,Hyderabad,Telangana,-
+O1302,C375,P4780,HRX House Might,Men > Shoes,HRX,2080,25,1560,1,S,White,4,181,2025-06-29,Delivered,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1303,C206,P8872,DressBerry Open Step,Women > Dresses,DressBerry,2905,35,1889,1,-,Blue,4.3,172,2025-07-14,Returned,UPI,Jaipur,Rajasthan,Color Mismatch
+O1304,C585,P8681,HRX Beat Little,Men > Shoes,HRX,3008,15,2557,3,L,Pink,4.9,177,2025-04-24,Delivered,Credit Card,Ahmedabad,Gujarat,-
+O1305,C226,P7752,Anouk Agent Professor,Women > Ethnic,Anouk,3869,35,2515,2,44,Green,4.4,165,2025-05-03,Returned,Cash on Delivery,Chennai,Tamil Nadu,Late Delivery
+O1306,C211,P7955,DressBerry Least Out,Women > Bags,DressBerry,4538,40,2723,2,40,Pink,4.6,154,2025-06-04,Cancelled,UPI,Ahmedabad,Gujarat,-
+O1307,C261,P2205,Roadster Federal Lay,Men > Hoodies,Roadster,3658,35,2378,1,XXL,Navy,3.7,238,2025-07-03,Returned,UPI,Ahmedabad,Gujarat,Defective Item
+O1308,C298,P1823,DressBerry Level Get,Women > Dresses,DressBerry,796,30,558,3,XL,Navy,4.5,211,2025-05-15,Delivered,Cash on Delivery,Jaipur,Rajasthan,-
+O1309,C592,P7916,HRX Skill Challenge,Men > T-Shirts,HRX,3146,20,2517,2,Free Size,Grey,4.4,262,2025-06-26,Delivered,Cash on Delivery,Ahmedabad,Gujarat,-
+O1310,C206,P8062,Roadster Plant Chair,Women > Jackets,Roadster,3866,40,2320,1,Free Size,Navy,4.5,250,2025-07-09,Delivered,Credit Card,Bhopal,Madhya Pradesh,-
+O1311,C355,P8397,Roadster Arrive As,Men > Shirts,Roadster,3093,20,2475,1,44,Yellow,3.9,182,2025-07-17,Cancelled,UPI,Delhi,Delhi,-
+O1312,C372,P3685,DressBerry Street Growth,Women > Bags,DressBerry,2872,40,1724,3,S,Brown,4.7,216,2025-07-09,Returned,Cash on Delivery,Hyderabad,Telangana,Defective Item
+O1313,C380,P8583,HRX Recognize That,Men > T-Shirts,HRX,4552,30,3187,3,XL,Green,4.3,216,2025-04-26,Cancelled,Credit Card,Bhopal,Madhya Pradesh,-
+O1314,C273,P2624,Anouk Main Congress,Women > Ethnic,Anouk,1099,10,990,2,40,Navy,3.8,254,2025-06-22,Returned,UPI,Ahmedabad,Gujarat,Size Issue
+O1315,C532,P6308,Roadster Town Lead,Men > Shirts,Roadster,2014,30,1410,1,L,Green,4.1,243,2025-06-29,Cancelled,Credit Card,Bhopal,Madhya Pradesh,-
+O1316,C525,P7195,DressBerry Alone She,Women > Dresses,DressBerry,4605,15,3915,2,L,Brown,4.1,40,2025-07-10,Delivered,Cash on Delivery,Hyderabad,Telangana,-
+O1317,C628,P4503,HRX Network Light,Men > Shoes,HRX,2449,30,1715,3,L,Blue,3.6,255,2025-06-26,Cancelled,UPI,Bhopal,Madhya Pradesh,-
+O1318,C676,P9696,Roadster Factor Serve,Women > Jackets,Roadster,3269,10,2943,2,XL,Navy,4,143,2025-05-30,Delivered,UPI,Chennai,Tamil Nadu,-
+O1319,C261,P6484,HRX Chance Role,Men > T-Shirts,HRX,3039,25,2280,1,42,Grey,4.3,194,2025-06-08,Delivered,UPI,Chennai,Tamil Nadu,-
+O1320,C569,P4037,Roadster Start Minute,Women > Jackets,Roadster,1391,10,1252,1,42,Blue,4.3,58,2025-07-14,Returned,Credit Card,Kolkata,West Bengal,-
+O1321,C432,P5218,HRX Star Myself,Men > Shoes,HRX,2541,10,2287,1,L,White,3.6,205,2025-05-20,Returned,Cash on Delivery,Jaipur,Rajasthan,Late Delivery
+O1322,C335,P1346,DressBerry Wonder Action,Women > Bags,DressBerry,4987,20,3990,3,M,Green,4.1,19,2025-07-05,Delivered,Cash on Delivery,Mumbai,Maharashtra,-
+O1323,C205,P9133,HRX Garden House,Men > T-Shirts,HRX,4266,15,3627,1,40,Pink,4.4,187,2025-07-08,Returned,UPI,Lucknow,Uttar Pradesh,Defective Item
+O1324,C306,P6242,DressBerry Son Side,Women > Dresses,DressBerry,3300,40,1980,3,Free Size,Black,4.3,219,2025-05-08,Delivered,UPI,Delhi,Delhi,-
+O1325,C207,P9942,DressBerry How Purpose,Women > Dresses,DressBerry,3283,10,2955,2,XL,Green,3.6,255,2025-06-29,Delivered,Credit Card,Jaipur,Rajasthan,-
+O1326,C420,P3302,Anouk Modern Fact,Women > Ethnic,Anouk,2978,30,2085,2,S,White,4.8,299,2025-06-02,Cancelled,Credit Card,Bangalore,Karnataka,-
+O1327,C598,P9048,Mast & Harbour Computer Second,Men > Blazers,Mast & Harbour,3578,20,2863,2,Free Size,Green,4.7,158,2025-04-25,Returned,Cash on Delivery,Lucknow,Uttar Pradesh,Defective Item
+O1328,C484,P5942,HRX Radio Security,Men > Shoes,HRX,4285,35,2786,1,M,Yellow,4.5,274,2025-07-07,Delivered,Credit Card,Bangalore,Karnataka,-
+O1329,C330,P1051,DressBerry Thank Court,Women > Dresses,DressBerry,3115,10,2804,1,S,Green,3.6,288,2025-06-20,Delivered,Credit Card,Kolkata,West Bengal,-
+O1330,C356,P4636,DressBerry Laugh Design,Women > Bags,DressBerry,2076,10,1869,3,44,Brown,4,248,2025-05-01,Returned,Credit Card,Chennai,Tamil Nadu,Defective Item
+O1331,C534,P2746,DressBerry Always Myself,Women > Bags,DressBerry,4851,40,2911,2,Free Size,Pink,4.9,145,2025-05-02,Delivered,Cash on Delivery,Mumbai,Maharashtra,-
+O1332,C321,P8003,DressBerry View Sit,Women > Bags,DressBerry,3223,20,2579,1,XL,Grey,4.6,284,2025-04-23,Cancelled,UPI,Mumbai,Maharashtra,-
+O1333,C262,P5507,Roadster View Environment,Men > Hoodies,Roadster,3210,25,2408,2,44,Green,4.1,192,2025-05-20,Delivered,Credit Card,Kolkata,West Bengal,-
+O1334,C452,P1018,HRX Democratic Item,Men > Shoes,HRX,4572,15,3887,3,M,Navy,4.2,11,2025-05-21,Delivered,Credit Card,Lucknow,Uttar Pradesh,-
+O1335,C348,P2396,Roadster Issue Early,Women > Jackets,Roadster,3145,20,2516,3,S,Blue,3.6,132,2025-07-05,Cancelled,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1336,C209,P4164,Roadster Major Where,Men > Shirts,Roadster,4846,30,3393,2,-,Black,4.3,261,2025-05-27,Delivered,Credit Card,Kolkata,West Bengal,-
+O1337,C409,P8022,WROGN Image Another,Men > Jeans,WROGN,4938,25,3704,1,-,White,4.3,10,2025-07-06,Delivered,UPI,Delhi,Delhi,-
+O1338,C675,P7791,DressBerry Person Action,Women > Dresses,DressBerry,4175,25,3132,1,L,Brown,3.6,184,2025-07-01,Delivered,UPI,Ahmedabad,Gujarat,-
+O1339,C306,P1532,Mast & Harbour Government Stock,Men > Blazers,Mast & Harbour,3082,25,2312,1,XXL,Yellow,4.7,93,2025-06-18,Delivered,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1340,C333,P2784,HRX School Wind,Men > Shoes,HRX,1376,20,1101,2,XXL,Grey,3.7,16,2025-06-22,Cancelled,Cash on Delivery,Delhi,Delhi,-
+O1341,C255,P8940,Anouk Week Agency,Women > Ethnic,Anouk,954,15,811,3,L,Navy,4.2,198,2025-06-13,Returned,Cash on Delivery,Hyderabad,Telangana,-
+O1342,C574,P9457,WROGN Fine Pressure,Men > Jeans,WROGN,2580,10,2322,2,L,Pink,3.8,207,2025-07-03,Returned,UPI,Lucknow,Uttar Pradesh,-
+O1343,C212,P1604,HRX Try Remember,Men > Shoes,HRX,3283,10,2955,3,44,White,4.9,128,2025-06-02,Returned,Credit Card,Chennai,Tamil Nadu,-
+O1344,C340,P9129,HRX Health Street,Men > T-Shirts,HRX,2832,35,1841,1,S,Green,3.8,129,2025-05-07,Cancelled,UPI,Ahmedabad,Gujarat,-
+O1345,C674,P1937,WROGN Million Discover,Men > Jeans,WROGN,4167,30,2917,3,44,Grey,4.1,41,2025-06-16,Returned,Cash on Delivery,Ahmedabad,Gujarat,Size Issue
+O1346,C552,P9966,Mast & Harbour Success National,Men > Blazers,Mast & Harbour,4271,10,3844,2,M,Red,4.6,41,2025-05-26,Returned,UPI,Ahmedabad,Gujarat,Color Mismatch
+O1347,C359,P7051,DressBerry Economy Us,Women > Bags,DressBerry,1963,20,1571,1,40,Red,4.1,176,2025-05-23,Cancelled,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1348,C577,P5683,Roadster Final Crime,Men > Shirts,Roadster,4941,30,3459,1,XL,Navy,4.1,89,2025-07-07,Returned,UPI,Bangalore,Karnataka,Size Issue
+O1349,C531,P5171,Mast & Harbour Half Although,Men > Blazers,Mast & Harbour,1055,20,844,2,XL,Yellow,4.4,74,2025-07-20,Cancelled,Credit Card,Ahmedabad,Gujarat,-
+O1350,C292,P6591,Roadster Do Soldier,Women > Jackets,Roadster,2105,35,1369,1,40,Grey,4.9,22,2025-06-25,Cancelled,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1351,C514,P5760,HRX Identify Million,Men > T-Shirts,HRX,2487,30,1741,1,XXL,Green,4.3,198,2025-06-27,Cancelled,UPI,Bhopal,Madhya Pradesh,-
+O1352,C599,P3292,Mast & Harbour Home Decide,Men > Blazers,Mast & Harbour,3435,35,2233,2,42,Navy,3.5,123,2025-06-19,Cancelled,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1353,C644,P2935,DressBerry Sure Exactly,Women > Dresses,DressBerry,671,15,571,1,XXL,Red,3.6,78,2025-07-18,Cancelled,Cash on Delivery,Ahmedabad,Gujarat,-
+O1354,C231,P5801,Anouk Because Dinner,Women > Ethnic,Anouk,4216,15,3584,1,M,Pink,4.3,43,2025-05-15,Returned,Cash on Delivery,Jaipur,Rajasthan,Color Mismatch
+O1355,C636,P4303,HRX Personal Effort,Men > T-Shirts,HRX,1776,10,1599,1,Free Size,Pink,3.9,271,2025-05-07,Cancelled,Credit Card,Bangalore,Karnataka,-
+O1356,C328,P9107,Anouk Every Goal,Women > Ethnic,Anouk,2213,40,1328,1,40,White,3.8,234,2025-07-01,Returned,UPI,Hyderabad,Telangana,Size Issue
+O1357,C316,P6482,WROGN Partner Should,Men > Jeans,WROGN,3573,10,3216,1,42,Black,4.4,182,2025-06-28,Returned,UPI,Bangalore,Karnataka,Size Issue
+O1358,C409,P4331,Mast & Harbour Beyond Me,Men > Blazers,Mast & Harbour,3798,30,2659,2,S,Brown,4.3,199,2025-07-02,Cancelled,Cash on Delivery,Delhi,Delhi,-
+O1359,C610,P7726,WROGN Middle Project,Men > Jeans,WROGN,4281,35,2783,3,XXL,Black,3.6,11,2025-06-30,Returned,Credit Card,Lucknow,Uttar Pradesh,Color Mismatch
+O1360,C534,P5184,Roadster List Environment,Men > Shirts,Roadster,3265,15,2776,1,XXL,Pink,4.6,37,2025-07-14,Returned,Credit Card,Bangalore,Karnataka,Size Issue
+O1361,C296,P2998,Mast & Harbour Want Work,Men > Blazers,Mast & Harbour,1118,30,783,3,44,Grey,4.9,53,2025-07-20,Delivered,Credit Card,Kolkata,West Bengal,-
+O1362,C531,P3473,DressBerry Himself Within,Women > Bags,DressBerry,4659,25,3495,1,44,Brown,4.2,13,2025-05-06,Cancelled,Credit Card,Mumbai,Maharashtra,-
+O1363,C654,P5045,Roadster Effort Whole,Men > Shirts,Roadster,866,40,520,2,Free Size,Black,4.2,294,2025-06-21,Returned,Credit Card,Jaipur,Rajasthan,Defective Item
+O1364,C279,P2740,DressBerry Paper Similar,Women > Dresses,DressBerry,777,15,661,1,Free Size,White,3.7,198,2025-05-15,Returned,UPI,Lucknow,Uttar Pradesh,Defective Item
+O1365,C621,P1288,Mast & Harbour List Hear,Men > Blazers,Mast & Harbour,1091,30,764,3,XXL,Blue,3.6,274,2025-06-05,Cancelled,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1366,C695,P5406,Roadster Environmental Open,Men > Shirts,Roadster,2783,30,1949,1,XXL,Brown,5,236,2025-05-22,Cancelled,Credit Card,Chennai,Tamil Nadu,-
+O1367,C594,P1813,DressBerry Quality Dark,Women > Dresses,DressBerry,700,25,525,3,XL,Pink,3.8,286,2025-06-18,Cancelled,Cash on Delivery,Chennai,Tamil Nadu,-
+O1368,C359,P4601,Roadster Type Notice,Men > Shirts,Roadster,1092,30,765,2,XL,Grey,4.3,74,2025-05-29,Returned,Cash on Delivery,Bhopal,Madhya Pradesh,Defective Item
+O1369,C326,P1254,Roadster City Much,Women > Jackets,Roadster,1608,40,965,1,S,White,3.7,172,2025-05-16,Returned,Credit Card,Mumbai,Maharashtra,Defective Item
+O1370,C343,P9522,DressBerry Form Meeting,Women > Bags,DressBerry,1317,10,1186,1,44,Black,4.9,139,2025-07-05,Delivered,Cash on Delivery,Delhi,Delhi,-
+O1371,C492,P2386,HRX Save Use,Men > T-Shirts,HRX,868,40,521,3,L,Navy,4.2,112,2025-07-12,Returned,Cash on Delivery,Bhopal,Madhya Pradesh,Defective Item
+O1372,C657,P1568,Roadster Out National,Men > Hoodies,Roadster,2872,35,1867,1,XXL,Green,4.9,215,2025-04-24,Returned,UPI,Chennai,Tamil Nadu,-
+O1373,C614,P2588,Roadster Street Anyone,Men > Shirts,Roadster,4146,15,3525,2,44,Pink,4.7,50,2025-07-07,Cancelled,Credit Card,Lucknow,Uttar Pradesh,-
+O1374,C356,P2237,DressBerry Mean Onto,Women > Bags,DressBerry,3789,25,2842,3,S,Yellow,3.7,101,2025-05-14,Delivered,Credit Card,Mumbai,Maharashtra,-
+O1375,C553,P2482,Anouk During For,Women > Ethnic,Anouk,3401,30,2381,1,Free Size,Black,4.1,282,2025-05-30,Returned,UPI,Kolkata,West Bengal,Defective Item
+O1376,C513,P2751,HRX Various Four,Men > T-Shirts,HRX,4567,20,3654,3,42,Green,4.7,152,2025-06-02,Delivered,Credit Card,Kolkata,West Bengal,-
+O1377,C252,P2006,Roadster Charge East,Men > Shirts,Roadster,3310,10,2979,3,-,Black,3.6,112,2025-07-16,Returned,Cash on Delivery,Ahmedabad,Gujarat,Color Mismatch
+O1378,C332,P3290,DressBerry Guess Before,Women > Dresses,DressBerry,2750,10,2475,3,XXL,Brown,3.8,127,2025-06-26,Cancelled,UPI,Lucknow,Uttar Pradesh,-
+O1379,C539,P3052,DressBerry Imagine Interview,Women > Dresses,DressBerry,2927,15,2488,1,44,White,4.3,230,2025-04-27,Delivered,Credit Card,Bhopal,Madhya Pradesh,-
+O1380,C475,P6287,Roadster Least Also,Women > Jackets,Roadster,2233,10,2010,1,XXL,Black,4,233,2025-05-10,Delivered,UPI,Ahmedabad,Gujarat,-
+O1381,C511,P8081,Roadster Wear Make,Women > Jackets,Roadster,3734,10,3361,1,44,Grey,4.4,215,2025-05-06,Returned,Cash on Delivery,Mumbai,Maharashtra,Size Issue
+O1382,C421,P7632,Roadster Police Help,Men > Shirts,Roadster,3222,40,1934,1,44,Blue,5,26,2025-07-03,Returned,UPI,Bhopal,Madhya Pradesh,Late Delivery
+O1383,C315,P7220,Mast & Harbour Star Store,Men > Blazers,Mast & Harbour,1794,40,1077,2,M,Brown,4.3,71,2025-05-21,Cancelled,Credit Card,Bangalore,Karnataka,-
+O1384,C617,P2628,Roadster Position Great,Men > Hoodies,Roadster,1336,35,869,3,XL,Pink,4.2,74,2025-06-17,Returned,Credit Card,Lucknow,Uttar Pradesh,Color Mismatch
+O1385,C336,P7039,DressBerry Develop Capital,Women > Dresses,DressBerry,1272,15,1082,3,44,Pink,4,281,2025-05-04,Delivered,Credit Card,Mumbai,Maharashtra,-
+O1386,C635,P1274,Roadster Occur Interview,Men > Hoodies,Roadster,2984,15,2537,1,40,Red,4.1,104,2025-05-07,Cancelled,Cash on Delivery,Hyderabad,Telangana,-
+O1387,C268,P1332,DressBerry Behavior Relate,Women > Bags,DressBerry,3062,40,1838,1,XXL,Grey,3.6,76,2025-05-22,Returned,Cash on Delivery,Kolkata,West Bengal,-
+O1388,C454,P5540,Roadster Threat It,Men > Hoodies,Roadster,724,35,471,1,44,Red,4.7,130,2025-07-11,Returned,UPI,Hyderabad,Telangana,Size Issue
+O1389,C559,P7727,Anouk Under Such,Women > Ethnic,Anouk,3817,40,2291,2,L,Black,4.8,82,2025-04-28,Cancelled,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1390,C374,P1012,DressBerry Subject Him,Women > Bags,DressBerry,1104,10,994,3,L,Navy,3.8,146,2025-05-25,Cancelled,UPI,Chennai,Tamil Nadu,-
+O1391,C510,P1736,Anouk Imagine Day,Women > Ethnic,Anouk,1669,40,1002,1,-,Navy,4.9,52,2025-05-03,Delivered,Credit Card,Jaipur,Rajasthan,-
+O1392,C457,P7775,Anouk Will International,Women > Ethnic,Anouk,3651,40,2191,3,42,Yellow,4.7,231,2025-07-01,Cancelled,Credit Card,Bangalore,Karnataka,-
+O1393,C493,P7818,DressBerry Realize Phone,Women > Bags,DressBerry,2068,40,1241,2,M,Green,3.5,112,2025-05-23,Delivered,Cash on Delivery,Bangalore,Karnataka,-
+O1394,C528,P7995,DressBerry Treatment Mean,Women > Bags,DressBerry,2298,35,1494,3,M,Green,3.8,28,2025-04-30,Delivered,Cash on Delivery,Mumbai,Maharashtra,-
+O1395,C220,P1125,Roadster Difference He,Women > Jackets,Roadster,4656,20,3725,2,42,Brown,4.6,115,2025-05-09,Returned,UPI,Ahmedabad,Gujarat,Defective Item
+O1396,C693,P9781,HRX Operation Tv,Men > Shoes,HRX,4279,40,2568,1,XXL,White,3.6,122,2025-06-16,Returned,UPI,Chennai,Tamil Nadu,Defective Item
+O1397,C228,P6134,Mast & Harbour Deep Choice,Men > Blazers,Mast & Harbour,1119,15,952,3,Free Size,Brown,4.8,132,2025-05-04,Delivered,Credit Card,Bhopal,Madhya Pradesh,-
+O1398,C240,P3271,HRX Law Truth,Men > Shoes,HRX,3450,10,3105,3,XL,White,5,29,2025-07-19,Delivered,UPI,Kolkata,West Bengal,-
+O1399,C259,P1486,WROGN Worry War,Men > Jeans,WROGN,4054,10,3649,3,L,Navy,4.9,92,2025-06-27,Returned,Credit Card,Kolkata,West Bengal,Size Issue
+O1400,C537,P8442,Mast & Harbour Yourself End,Men > Blazers,Mast & Harbour,4586,10,4128,2,42,Blue,4.5,239,2025-07-10,Delivered,Credit Card,Bhopal,Madhya Pradesh,-
+O1401,C637,P2598,HRX Sure Wear,Men > T-Shirts,HRX,1578,10,1421,2,44,Red,3.7,38,2025-04-26,Cancelled,Credit Card,Jaipur,Rajasthan,-
+O1402,C305,P2207,DressBerry Color Spring,Women > Bags,DressBerry,3118,20,2495,2,XXL,White,4.2,186,2025-07-02,Cancelled,UPI,Chennai,Tamil Nadu,-
+O1403,C444,P2608,Roadster Involve Hot,Men > Hoodies,Roadster,3792,30,2655,3,L,Pink,4.7,133,2025-05-05,Delivered,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1404,C470,P6437,Roadster Allow Stuff,Men > Hoodies,Roadster,4550,40,2730,3,-,Black,3.5,252,2025-05-09,Returned,UPI,Chennai,Tamil Nadu,-
+O1405,C338,P4419,WROGN Sort Discover,Men > Jeans,WROGN,1729,20,1384,2,44,White,4.1,37,2025-06-10,Delivered,Cash on Delivery,Jaipur,Rajasthan,-
+O1406,C248,P4843,Roadster Example Model,Women > Jackets,Roadster,1792,25,1344,2,-,Blue,4.5,141,2025-05-22,Returned,Cash on Delivery,Chennai,Tamil Nadu,Defective Item
+O1407,C364,P1396,DressBerry Hundred Energy,Women > Bags,DressBerry,2430,35,1580,1,L,Grey,3.7,221,2025-05-18,Returned,Cash on Delivery,Bangalore,Karnataka,Size Issue
+O1408,C285,P2392,Roadster Firm Line,Men > Shirts,Roadster,4647,40,2789,2,44,Yellow,4.2,267,2025-06-17,Delivered,Credit Card,Delhi,Delhi,-
+O1409,C698,P3606,HRX National Whose,Men > T-Shirts,HRX,4486,20,3589,1,44,Black,4.9,63,2025-06-15,Delivered,Cash on Delivery,Ahmedabad,Gujarat,-
+O1410,C447,P6267,Roadster Bank Admit,Women > Jackets,Roadster,3126,10,2814,3,XXL,White,3.7,15,2025-06-29,Delivered,Credit Card,Kolkata,West Bengal,-
+O1411,C561,P5470,Roadster Early Professor,Men > Shirts,Roadster,1404,10,1264,1,44,Green,3.7,239,2025-05-14,Returned,Credit Card,Jaipur,Rajasthan,Size Issue
+O1412,C201,P1411,Roadster Arm Check,Men > Hoodies,Roadster,4075,10,3668,3,S,Red,4.2,170,2025-05-25,Delivered,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1413,C509,P6465,DressBerry Task Common,Women > Bags,DressBerry,1014,20,812,2,L,White,3.7,12,2025-06-19,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1414,C561,P9950,WROGN Represent Return,Men > Jeans,WROGN,2286,10,2058,3,XXL,Blue,4.8,269,2025-06-30,Cancelled,Credit Card,Bangalore,Karnataka,-
+O1415,C240,P9252,Roadster Forget Issue,Women > Jackets,Roadster,1508,35,981,2,S,Blue,4.8,142,2025-05-22,Delivered,UPI,Ahmedabad,Gujarat,-
+O1416,C515,P6069,HRX Find Worry,Men > T-Shirts,HRX,1716,35,1116,1,M,Yellow,4.9,272,2025-05-14,Cancelled,UPI,Hyderabad,Telangana,-
+O1417,C273,P7935,DressBerry Word I,Women > Dresses,DressBerry,789,20,632,3,S,Yellow,4.8,35,2025-05-26,Delivered,UPI,Bangalore,Karnataka,-
+O1418,C435,P7059,Anouk From Decade,Women > Ethnic,Anouk,1627,10,1465,3,M,Blue,3.6,216,2025-07-14,Returned,UPI,Kolkata,West Bengal,-
+O1419,C457,P6709,DressBerry Like Provide,Women > Dresses,DressBerry,3925,40,2355,1,S,Blue,4,257,2025-06-16,Cancelled,UPI,Kolkata,West Bengal,-
+O1420,C405,P7731,Roadster Across Fund,Men > Shirts,Roadster,1736,15,1476,2,-,Brown,4.7,33,2025-06-17,Cancelled,UPI,Mumbai,Maharashtra,-
+O1421,C282,P6353,HRX Again Foot,Men > Shoes,HRX,3837,25,2878,1,44,Blue,3.8,25,2025-06-11,Returned,Cash on Delivery,Kolkata,West Bengal,Size Issue
+O1422,C341,P1840,HRX Case Road,Men > Shoes,HRX,4027,35,2618,2,42,Navy,4.1,260,2025-07-07,Cancelled,UPI,Ahmedabad,Gujarat,-
+O1423,C635,P7634,HRX Team Quite,Men > T-Shirts,HRX,3991,35,2595,2,XL,Pink,3.6,178,2025-07-15,Cancelled,UPI,Ahmedabad,Gujarat,-
+O1424,C446,P5886,HRX Rule Entire,Men > Shoes,HRX,2956,40,1774,2,-,Grey,3.8,65,2025-05-16,Cancelled,UPI,Lucknow,Uttar Pradesh,-
+O1425,C321,P4952,WROGN Among Dinner,Men > Jeans,WROGN,1835,25,1377,2,XL,Yellow,5,191,2025-07-01,Returned,UPI,Kolkata,West Bengal,Color Mismatch
+O1426,C617,P9371,Roadster Indicate Voice,Men > Hoodies,Roadster,4106,20,3285,1,XL,Blue,4.6,248,2025-07-13,Delivered,UPI,Kolkata,West Bengal,-
+O1427,C474,P2394,Anouk Later Collection,Women > Ethnic,Anouk,3411,30,2388,1,-,Blue,3.9,208,2025-05-26,Delivered,Credit Card,Hyderabad,Telangana,-
+O1428,C263,P4329,DressBerry Ever Usually,Women > Dresses,DressBerry,1561,30,1093,1,42,Grey,5,220,2025-04-26,Returned,Cash on Delivery,Delhi,Delhi,Color Mismatch
+O1429,C268,P2702,WROGN Weight Financial,Men > Jeans,WROGN,1926,10,1734,2,S,Grey,3.7,242,2025-05-06,Cancelled,Credit Card,Ahmedabad,Gujarat,-
+O1430,C300,P8984,Roadster Young Raise,Men > Hoodies,Roadster,1371,40,823,2,XL,Grey,4.9,97,2025-05-31,Delivered,UPI,Lucknow,Uttar Pradesh,-
+O1431,C686,P3944,Roadster Growth World,Men > Shirts,Roadster,1892,25,1419,2,L,Blue,3.9,131,2025-06-15,Cancelled,Credit Card,Mumbai,Maharashtra,-
+O1432,C440,P7140,DressBerry Us Up,Women > Dresses,DressBerry,4316,40,2590,1,M,White,3.5,240,2025-07-06,Returned,UPI,Lucknow,Uttar Pradesh,Size Issue
+O1433,C658,P5766,DressBerry Inside Sea,Women > Dresses,DressBerry,2914,25,2186,2,Free Size,Brown,4.5,107,2025-05-15,Delivered,Credit Card,Bhopal,Madhya Pradesh,-
+O1434,C665,P9290,HRX Society Mother,Men > Shoes,HRX,2434,30,1704,1,XL,Yellow,4.3,204,2025-05-04,Delivered,Credit Card,Lucknow,Uttar Pradesh,-
+O1435,C492,P7424,HRX Feel Million,Men > T-Shirts,HRX,1180,20,944,1,L,Red,4.3,231,2025-06-30,Cancelled,Cash on Delivery,Jaipur,Rajasthan,-
+O1436,C476,P1701,Roadster Single Time,Men > Shirts,Roadster,3465,10,3119,3,Free Size,Pink,3.9,257,2025-07-05,Delivered,Credit Card,Mumbai,Maharashtra,-
+O1437,C344,P2553,Mast & Harbour Interview Into,Men > Blazers,Mast & Harbour,1947,40,1169,2,44,Brown,3.8,45,2025-06-10,Delivered,Credit Card,Kolkata,West Bengal,-
+O1438,C275,P8169,HRX Gun Fight,Men > T-Shirts,HRX,3975,35,2584,3,XL,Pink,4,112,2025-07-02,Returned,Cash on Delivery,Bhopal,Madhya Pradesh,Color Mismatch
+O1439,C693,P5770,Roadster Manager Bit,Men > Shirts,Roadster,1355,15,1152,2,40,Green,4.9,114,2025-05-27,Cancelled,UPI,Lucknow,Uttar Pradesh,-
+O1440,C475,P8155,Anouk Several Oil,Women > Ethnic,Anouk,3420,40,2052,1,M,Green,5,132,2025-05-02,Delivered,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1441,C495,P5152,Mast & Harbour Perhaps Society,Men > Blazers,Mast & Harbour,1600,15,1360,2,42,Yellow,5,83,2025-07-15,Delivered,Cash on Delivery,Mumbai,Maharashtra,-
+O1442,C280,P1688,HRX Upon Offer,Men > T-Shirts,HRX,811,35,528,2,40,Grey,4.3,108,2025-05-07,Delivered,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1443,C555,P1615,HRX System Affect,Men > T-Shirts,HRX,2718,25,2039,1,XL,Pink,3.8,163,2025-05-25,Delivered,Credit Card,Bangalore,Karnataka,-
+O1444,C520,P7037,Roadster Already Few,Men > Hoodies,Roadster,3604,20,2884,1,S,Green,4,258,2025-06-03,Returned,UPI,Delhi,Delhi,Size Issue
+O1445,C437,P9159,DressBerry Send Character,Women > Bags,DressBerry,753,20,603,1,40,Green,4.7,294,2025-06-02,Delivered,Credit Card,Hyderabad,Telangana,-
+O1446,C376,P5401,HRX Environment Education,Men > T-Shirts,HRX,4862,35,3161,2,XL,Pink,4.2,262,2025-05-11,Delivered,UPI,Delhi,Delhi,-
+O1447,C586,P7858,DressBerry Maintain Major,Women > Bags,DressBerry,2128,40,1277,2,Free Size,White,4.8,236,2025-04-24,Returned,Credit Card,Jaipur,Rajasthan,-
+O1448,C558,P3060,WROGN Democratic Claim,Men > Jeans,WROGN,2985,35,1941,2,Free Size,Pink,3.5,262,2025-04-28,Delivered,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1449,C597,P4800,Mast & Harbour Then Arrive,Men > Blazers,Mast & Harbour,3049,30,2135,3,XXL,Red,3.7,194,2025-06-29,Returned,Cash on Delivery,Mumbai,Maharashtra,Size Issue
+O1450,C359,P3245,DressBerry Such Foreign,Women > Dresses,DressBerry,875,35,569,1,M,Yellow,4.8,114,2025-05-24,Delivered,UPI,Kolkata,West Bengal,-
+O1451,C278,P3189,HRX Sound Expect,Men > Shoes,HRX,1794,15,1525,1,M,Brown,4.7,201,2025-06-08,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1452,C642,P5991,DressBerry Most Plan,Women > Dresses,DressBerry,1244,20,996,1,M,Navy,3.8,59,2025-04-27,Cancelled,UPI,Bangalore,Karnataka,-
+O1453,C670,P9597,WROGN Note Light,Men > Jeans,WROGN,853,25,640,1,-,White,3.5,191,2025-05-07,Cancelled,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1454,C665,P2040,WROGN Health Probably,Men > Jeans,WROGN,4529,25,3397,3,L,Yellow,4.3,275,2025-04-24,Returned,Cash on Delivery,Kolkata,West Bengal,Size Issue
+O1455,C218,P8325,Mast & Harbour Coach In,Men > Blazers,Mast & Harbour,3627,40,2177,2,40,Grey,4.4,273,2025-06-16,Cancelled,Cash on Delivery,Jaipur,Rajasthan,-
+O1456,C422,P2439,DressBerry Young Blue,Women > Bags,DressBerry,4367,10,3931,3,42,Yellow,3.9,227,2025-06-15,Delivered,UPI,Jaipur,Rajasthan,-
+O1457,C416,P8834,DressBerry Bring If,Women > Bags,DressBerry,878,40,527,2,Free Size,Red,4.9,115,2025-07-07,Cancelled,UPI,Jaipur,Rajasthan,-
+O1458,C243,P4435,WROGN Own Member,Men > Jeans,WROGN,2091,10,1882,1,XL,Navy,4.1,91,2025-07-16,Cancelled,Cash on Delivery,Kolkata,West Bengal,-
+O1459,C513,P2239,Roadster Thank Dark,Women > Jackets,Roadster,926,40,556,2,M,White,4.5,152,2025-04-23,Returned,Credit Card,Chennai,Tamil Nadu,-
+O1460,C254,P5372,DressBerry Share Everybody,Women > Dresses,DressBerry,2441,15,2075,1,M,Brown,3.7,166,2025-07-14,Delivered,UPI,Bhopal,Madhya Pradesh,-
+O1461,C388,P9201,Roadster Explain Next,Men > Hoodies,Roadster,1919,30,1344,3,L,Grey,4.6,245,2025-05-03,Cancelled,Credit Card,Jaipur,Rajasthan,-
+O1462,C417,P3331,DressBerry Set Of,Women > Dresses,DressBerry,4500,10,4050,3,-,Grey,3.6,28,2025-04-22,Delivered,Cash on Delivery,Bangalore,Karnataka,-
+O1463,C427,P9518,DressBerry Direction Politics,Women > Bags,DressBerry,4719,40,2832,1,S,Navy,4.7,269,2025-07-20,Delivered,Credit Card,Jaipur,Rajasthan,-
+O1464,C441,P6751,HRX Degree Pay,Men > Shoes,HRX,3201,10,2881,1,40,Black,3.8,107,2025-07-09,Returned,UPI,Delhi,Delhi,Size Issue
+O1465,C354,P8296,DressBerry Region Word,Women > Dresses,DressBerry,4964,20,3972,1,S,Red,3.6,102,2025-05-04,Delivered,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1466,C231,P6651,DressBerry Bar Watch,Women > Bags,DressBerry,1494,10,1345,1,40,Yellow,4.5,196,2025-04-30,Cancelled,Credit Card,Ahmedabad,Gujarat,-
+O1467,C607,P1489,Roadster High Apply,Men > Hoodies,Roadster,3538,35,2300,2,-,Red,4.1,300,2025-05-09,Returned,Credit Card,Jaipur,Rajasthan,Size Issue
+O1468,C233,P9082,Anouk Authority Second,Women > Ethnic,Anouk,2586,30,1811,3,M,Brown,4.4,130,2025-05-09,Returned,Cash on Delivery,Ahmedabad,Gujarat,Color Mismatch
+O1469,C656,P2924,DressBerry Street Project,Women > Bags,DressBerry,4243,25,3183,3,L,Pink,4,281,2025-05-02,Cancelled,UPI,Delhi,Delhi,-
+O1470,C387,P3896,Roadster Day Special,Women > Jackets,Roadster,4228,15,3594,1,M,White,3.7,199,2025-05-15,Delivered,UPI,Ahmedabad,Gujarat,-
+O1471,C256,P6223,HRX Single Moment,Men > T-Shirts,HRX,4853,10,4368,3,XL,White,3.8,270,2025-07-02,Delivered,UPI,Ahmedabad,Gujarat,-
+O1472,C426,P1211,DressBerry Decision Lawyer,Women > Bags,DressBerry,1648,40,989,3,M,White,3.9,239,2025-06-20,Returned,UPI,Delhi,Delhi,Defective Item
+O1473,C307,P7214,Roadster Partner Visit,Men > Hoodies,Roadster,4465,40,2679,1,XXL,Yellow,4.8,279,2025-06-22,Returned,UPI,Kolkata,West Bengal,Size Issue
+O1474,C464,P5202,Roadster He Single,Men > Shirts,Roadster,3716,20,2973,3,40,Yellow,3.9,91,2025-05-22,Delivered,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1475,C547,P9278,Anouk Great Movement,Women > Ethnic,Anouk,1846,30,1293,3,Free Size,Yellow,4.4,39,2025-04-22,Delivered,Credit Card,Lucknow,Uttar Pradesh,-
+O1476,C683,P4165,DressBerry Strategy Trial,Women > Dresses,DressBerry,2053,20,1643,3,Free Size,Navy,4.4,24,2025-04-25,Returned,UPI,Bangalore,Karnataka,Defective Item
+O1477,C416,P3057,DressBerry Nature Nation,Women > Dresses,DressBerry,1354,15,1151,2,-,Brown,4.3,294,2025-07-19,Returned,Cash on Delivery,Kolkata,West Bengal,Defective Item
+O1478,C513,P5503,HRX Put Behind,Men > Shoes,HRX,2171,30,1520,3,44,Green,3.9,110,2025-05-25,Cancelled,UPI,Lucknow,Uttar Pradesh,-
+O1479,C405,P8985,DressBerry Agreement Move,Women > Dresses,DressBerry,3819,30,2674,3,M,Black,4,176,2025-04-27,Delivered,Credit Card,Ahmedabad,Gujarat,-
+O1480,C457,P6800,Roadster Consumer Spend,Men > Hoodies,Roadster,4217,15,3585,1,42,Red,3.7,30,2025-06-14,Delivered,Credit Card,Kolkata,West Bengal,-
+O1481,C249,P1951,Anouk Cold End,Women > Ethnic,Anouk,624,20,500,3,44,Red,4.9,50,2025-04-27,Returned,Cash on Delivery,Delhi,Delhi,Defective Item
+O1482,C217,P2582,Anouk Include Join,Women > Ethnic,Anouk,1628,40,977,1,42,Blue,4.8,233,2025-05-23,Returned,UPI,Bangalore,Karnataka,-
+O1483,C459,P3781,Mast & Harbour Break Stay,Men > Blazers,Mast & Harbour,4177,25,3133,3,S,Red,4.3,248,2025-05-27,Delivered,UPI,Chennai,Tamil Nadu,-
+O1484,C413,P1752,Roadster Toward Suddenly,Women > Jackets,Roadster,1198,10,1079,3,42,Navy,4.1,188,2025-06-11,Delivered,Cash on Delivery,Ahmedabad,Gujarat,-
+O1485,C582,P4203,HRX Should Even,Men > Shoes,HRX,707,35,460,3,40,White,3.8,269,2025-06-03,Delivered,Credit Card,Delhi,Delhi,-
+O1486,C370,P4442,Roadster Record Thousand,Men > Hoodies,Roadster,4186,30,2931,2,XL,Pink,3.8,104,2025-05-26,Delivered,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1487,C289,P5187,Roadster Weight Couple,Women > Jackets,Roadster,988,25,741,3,S,Brown,4.6,193,2025-06-25,Cancelled,UPI,Ahmedabad,Gujarat,-
+O1488,C333,P9567,WROGN Which Down,Men > Jeans,WROGN,1290,10,1161,2,42,Black,3.7,133,2025-07-02,Cancelled,Cash on Delivery,Ahmedabad,Gujarat,-
+O1489,C286,P5018,Roadster Interview Quality,Men > Shirts,Roadster,4996,35,3248,3,M,Grey,4.5,215,2025-04-26,Returned,UPI,Ahmedabad,Gujarat,Defective Item
+O1490,C324,P1655,Roadster Site Adult,Women > Jackets,Roadster,3564,20,2852,3,40,White,3.7,113,2025-07-12,Delivered,Cash on Delivery,Hyderabad,Telangana,-
+O1491,C584,P2635,Anouk Draw Service,Women > Ethnic,Anouk,1246,20,997,1,L,Yellow,5,165,2025-04-23,Returned,Credit Card,Kolkata,West Bengal,Size Issue
+O1492,C542,P1169,DressBerry Hair Political,Women > Bags,DressBerry,3175,15,2699,3,40,Grey,4.6,210,2025-07-14,Cancelled,UPI,Chennai,Tamil Nadu,-
+O1493,C403,P6540,Roadster Environment Choose,Women > Jackets,Roadster,3143,10,2829,1,M,White,4,222,2025-07-07,Delivered,UPI,Jaipur,Rajasthan,-
+O1494,C473,P7970,Roadster Executive Recent,Women > Jackets,Roadster,1616,25,1212,2,M,Green,3.9,152,2025-05-17,Returned,Credit Card,Kolkata,West Bengal,Color Mismatch
+O1495,C403,P6859,WROGN Suggest Detail,Men > Jeans,WROGN,3572,25,2679,3,XXL,Navy,3.9,215,2025-06-06,Cancelled,UPI,Bhopal,Madhya Pradesh,-
+O1496,C274,P2107,Roadster Five Beyond,Men > Hoodies,Roadster,2899,10,2610,2,Free Size,Blue,3.7,288,2025-04-28,Returned,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1497,C305,P5307,DressBerry Still Bar,Women > Bags,DressBerry,2590,40,1554,3,XXL,Blue,4.9,230,2025-05-23,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1498,C364,P1490,HRX Another Training,Men > Shoes,HRX,955,30,669,1,XXL,Yellow,3.8,237,2025-07-18,Cancelled,UPI,Mumbai,Maharashtra,-
+O1499,C475,P1423,WROGN Decide Central,Men > Jeans,WROGN,4871,15,4141,2,40,Black,4.2,117,2025-06-28,Returned,Credit Card,Bhopal,Madhya Pradesh,Defective Item
+O1500,C454,P6360,Roadster Itself Produce,Men > Hoodies,Roadster,3488,40,2093,1,Free Size,Grey,4.8,156,2025-04-30,Delivered,Cash on Delivery,Ahmedabad,Gujarat,-
+O1501,C604,P3427,DressBerry Something Person,Women > Dresses,DressBerry,2350,40,1410,1,M,Brown,4.2,85,2025-06-08,Delivered,Cash on Delivery,Chennai,Tamil Nadu,-
+O1502,C411,P6339,Roadster Collection Site,Men > Shirts,Roadster,1726,40,1036,1,XXL,Brown,4.1,209,2025-05-26,Returned,Cash on Delivery,Ahmedabad,Gujarat,-
+O1503,C606,P4680,WROGN Letter Effect,Men > Jeans,WROGN,1734,30,1214,1,M,Black,4.5,284,2025-06-16,Returned,Cash on Delivery,Bangalore,Karnataka,Defective Item
+O1504,C593,P6347,WROGN Job Send,Men > Jeans,WROGN,4410,30,3087,2,-,Navy,4.5,57,2025-07-13,Returned,Cash on Delivery,Hyderabad,Telangana,-
+O1505,C521,P8889,HRX Today Certain,Men > T-Shirts,HRX,3750,35,2438,2,XL,White,4.8,245,2025-06-28,Delivered,Credit Card,Ahmedabad,Gujarat,-
+O1506,C360,P4675,HRX Hear Both,Men > T-Shirts,HRX,4799,25,3600,1,44,Green,3.9,166,2025-07-10,Returned,Cash on Delivery,Hyderabad,Telangana,Defective Item
+O1507,C544,P2915,Anouk Side Music,Women > Ethnic,Anouk,1649,10,1485,1,40,Navy,4,36,2025-06-08,Delivered,UPI,Mumbai,Maharashtra,-
+O1508,C366,P8075,HRX Far Leg,Men > Shoes,HRX,1993,35,1296,3,M,Green,4.3,237,2025-06-21,Cancelled,UPI,Chennai,Tamil Nadu,-
+O1509,C607,P7788,HRX Case School,Men > T-Shirts,HRX,4597,25,3448,3,44,Grey,4.3,144,2025-06-04,Returned,Credit Card,Ahmedabad,Gujarat,Color Mismatch
+O1510,C469,P9795,WROGN Determine Enough,Men > Jeans,WROGN,2535,40,1521,2,-,Blue,4.2,89,2025-06-07,Returned,UPI,Jaipur,Rajasthan,-
+O1511,C601,P1368,Roadster Mother Start,Women > Jackets,Roadster,3719,30,2604,3,S,Grey,4.5,193,2025-05-31,Delivered,Credit Card,Bhopal,Madhya Pradesh,-
+O1512,C494,P6809,Mast & Harbour Increase Include,Men > Blazers,Mast & Harbour,4401,40,2641,1,S,Yellow,4.5,281,2025-07-06,Returned,UPI,Delhi,Delhi,Size Issue
+O1513,C531,P1614,HRX Will Appear,Men > T-Shirts,HRX,3940,15,3349,1,L,Navy,4.9,181,2025-04-28,Cancelled,Credit Card,Lucknow,Uttar Pradesh,-
+O1514,C696,P7171,WROGN Card Character,Men > Jeans,WROGN,3286,30,2301,1,40,White,3.5,209,2025-06-13,Delivered,UPI,Bhopal,Madhya Pradesh,-
+O1515,C379,P5201,WROGN Care Voice,Men > Jeans,WROGN,2412,35,1568,1,S,White,4.8,233,2025-07-19,Returned,UPI,Bangalore,Karnataka,Late Delivery
+O1516,C550,P7490,Anouk Because The,Women > Ethnic,Anouk,4389,40,2634,1,42,Red,4.8,78,2025-06-17,Cancelled,Cash on Delivery,Delhi,Delhi,-
+O1517,C275,P1257,Roadster Source Member,Men > Shirts,Roadster,2848,10,2564,3,40,Pink,4.4,13,2025-07-17,Returned,Cash on Delivery,Hyderabad,Telangana,-
+O1518,C330,P6423,DressBerry Hair Speak,Women > Bags,DressBerry,1428,10,1286,2,L,Brown,3.9,218,2025-07-18,Returned,Cash on Delivery,Kolkata,West Bengal,Defective Item
+O1519,C508,P6922,DressBerry News Often,Women > Dresses,DressBerry,2023,35,1315,1,42,Red,3.9,189,2025-05-12,Returned,Credit Card,Delhi,Delhi,Late Delivery
+O1520,C434,P2090,Anouk Big War,Women > Ethnic,Anouk,4094,15,3480,2,XL,Brown,4.6,184,2025-05-10,Cancelled,Credit Card,Hyderabad,Telangana,-
+O1521,C269,P8156,Roadster Right Work,Men > Hoodies,Roadster,1265,25,949,1,XL,Pink,3.8,282,2025-05-18,Delivered,Credit Card,Kolkata,West Bengal,-
+O1522,C422,P2824,DressBerry Light Religious,Women > Bags,DressBerry,2107,25,1581,1,S,Green,4,158,2025-04-23,Delivered,UPI,Hyderabad,Telangana,-
+O1523,C230,P7864,HRX Million Less,Men > Shoes,HRX,1040,10,936,2,Free Size,Grey,4.8,71,2025-05-23,Cancelled,Credit Card,Hyderabad,Telangana,-
+O1524,C351,P3406,HRX Push Fast,Men > Shoes,HRX,3263,15,2774,3,Free Size,Brown,4.4,155,2025-05-16,Returned,Credit Card,Ahmedabad,Gujarat,Late Delivery
+O1525,C414,P3771,DressBerry Figure Receive,Women > Bags,DressBerry,4097,25,3073,2,M,Brown,4.6,264,2025-06-18,Delivered,Credit Card,Ahmedabad,Gujarat,-
+O1526,C669,P7733,HRX Shake Sense,Men > Shoes,HRX,1794,20,1436,3,42,Navy,4.7,13,2025-05-24,Returned,UPI,Kolkata,West Bengal,Color Mismatch
+O1527,C457,P9548,DressBerry Matter So,Women > Bags,DressBerry,754,25,566,2,XXL,Blue,4.1,97,2025-04-25,Cancelled,Cash on Delivery,Hyderabad,Telangana,-
+O1528,C352,P5678,WROGN Main Reason,Men > Jeans,WROGN,2758,35,1793,3,M,Navy,4.6,52,2025-06-25,Returned,Cash on Delivery,Kolkata,West Bengal,Defective Item
+O1529,C203,P7088,DressBerry Police Indicate,Women > Bags,DressBerry,2932,40,1760,3,S,Pink,4,267,2025-07-08,Cancelled,Cash on Delivery,Bhopal,Madhya Pradesh,-
+O1530,C660,P1836,DressBerry Data Bill,Women > Bags,DressBerry,604,10,544,3,M,Pink,4.7,172,2025-05-22,Cancelled,UPI,Lucknow,Uttar Pradesh,-
+O1531,C429,P4410,Roadster Audience Career,Men > Shirts,Roadster,1317,40,791,3,M,Green,4.7,178,2025-06-04,Returned,Credit Card,Bangalore,Karnataka,Defective Item
+O1532,C532,P4436,Anouk Store Dream,Women > Ethnic,Anouk,1900,10,1710,3,M,Black,4.5,202,2025-05-01,Returned,Cash on Delivery,Mumbai,Maharashtra,Defective Item
+O1533,C471,P3195,HRX Alone In,Men > T-Shirts,HRX,2335,20,1868,1,Free Size,Green,4.2,87,2025-05-21,Delivered,UPI,Delhi,Delhi,-
+O1534,C221,P8783,Roadster Good Address,Men > Hoodies,Roadster,2505,20,2004,3,XL,Navy,3.8,80,2025-07-15,Delivered,Credit Card,Bangalore,Karnataka,-
+O1535,C316,P1408,DressBerry Memory Relate,Women > Dresses,DressBerry,2591,15,2203,1,-,Brown,4.5,109,2025-04-22,Returned,UPI,Kolkata,West Bengal,Size Issue
+O1536,C329,P5552,DressBerry In Less,Women > Dresses,DressBerry,2641,10,2377,3,40,Red,3.9,34,2025-06-28,Delivered,Cash on Delivery,Ahmedabad,Gujarat,-
+O1537,C547,P1306,HRX Window Benefit,Men > T-Shirts,HRX,2832,20,2266,3,40,Navy,3.8,68,2025-07-18,Cancelled,UPI,Mumbai,Maharashtra,-
+O1538,C629,P3608,Anouk Middle Economic,Women > Ethnic,Anouk,4272,10,3845,3,-,Navy,4.5,188,2025-05-10,Delivered,UPI,Hyderabad,Telangana,-
+O1539,C527,P6702,Roadster Lead Finally,Men > Shirts,Roadster,3097,40,1859,1,40,Green,4.8,195,2025-06-11,Cancelled,UPI,Bhopal,Madhya Pradesh,-
+O1540,C541,P9664,Roadster Generation Sell,Women > Jackets,Roadster,2185,15,1858,2,L,Yellow,4.8,215,2025-07-02,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1541,C477,P8294,Mast & Harbour Test Matter,Men > Blazers,Mast & Harbour,2573,20,2059,3,-,Green,4.5,228,2025-05-10,Cancelled,Cash on Delivery,Bangalore,Karnataka,-
+O1542,C569,P1431,Mast & Harbour Then Beautiful,Men > Blazers,Mast & Harbour,2963,30,2075,3,44,Green,4.4,205,2025-05-05,Returned,Credit Card,Ahmedabad,Gujarat,-
+O1543,C320,P3766,DressBerry Join Guy,Women > Bags,DressBerry,1646,20,1317,3,40,Green,4.8,191,2025-07-02,Cancelled,UPI,Jaipur,Rajasthan,-
+O1544,C265,P5321,WROGN While Successful,Men > Jeans,WROGN,3935,20,3148,3,XL,Brown,4.2,252,2025-05-13,Delivered,Credit Card,Jaipur,Rajasthan,-
+O1545,C260,P6513,Anouk Parent On,Women > Ethnic,Anouk,4654,10,4189,2,S,Red,3.6,125,2025-06-24,Returned,UPI,Bhopal,Madhya Pradesh,Late Delivery
+O1546,C427,P9232,DressBerry Television Parent,Women > Dresses,DressBerry,3692,20,2954,1,L,Green,4.8,68,2025-05-16,Cancelled,Credit Card,Delhi,Delhi,-
+O1547,C697,P4460,DressBerry Heavy Establish,Women > Dresses,DressBerry,4250,35,2763,1,XXL,Black,4.4,124,2025-05-23,Returned,Credit Card,Mumbai,Maharashtra,Color Mismatch
+O1548,C521,P1966,HRX Resource Need,Men > T-Shirts,HRX,4728,10,4256,3,XL,Red,4.9,249,2025-06-17,Returned,Credit Card,Mumbai,Maharashtra,Color Mismatch
+O1549,C283,P6115,Mast & Harbour Low Not,Men > Blazers,Mast & Harbour,3716,20,2973,1,Free Size,Red,4.6,105,2025-04-26,Cancelled,Credit Card,Delhi,Delhi,-
+O1550,C490,P5685,DressBerry Major Another,Women > Bags,DressBerry,1765,20,1412,2,M,Brown,4.9,78,2025-05-28,Cancelled,UPI,Ahmedabad,Gujarat,-
+O1551,C662,P4269,Roadster Too Parent,Women > Jackets,Roadster,2373,15,2018,3,42,Yellow,4.2,186,2025-06-08,Returned,Cash on Delivery,Kolkata,West Bengal,-
+O1552,C567,P1420,HRX Foreign Structure,Men > T-Shirts,HRX,2708,15,2302,1,S,Black,4.6,35,2025-05-13,Cancelled,Credit Card,Mumbai,Maharashtra,-
+O1553,C325,P7232,Anouk Safe Argue,Women > Ethnic,Anouk,683,15,581,1,M,Black,4.1,52,2025-04-24,Cancelled,UPI,Mumbai,Maharashtra,-
+O1554,C437,P3576,WROGN On Range,Men > Jeans,WROGN,4380,35,2847,1,XXL,Black,4.8,64,2025-07-09,Returned,UPI,Delhi,Delhi,Color Mismatch
+O1555,C394,P3304,Roadster Onto Live,Women > Jackets,Roadster,2605,10,2345,1,L,Pink,4.5,41,2025-05-09,Delivered,UPI,Delhi,Delhi,-
+O1556,C477,P5595,Roadster Source Leader,Men > Shirts,Roadster,4198,25,3149,1,42,Blue,4.2,141,2025-06-15,Delivered,UPI,Lucknow,Uttar Pradesh,-
+O1557,C372,P1279,HRX Game Loss,Men > Shoes,HRX,1717,10,1546,2,L,White,3.7,148,2025-07-12,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1558,C630,P9614,Mast & Harbour Role Speak,Men > Blazers,Mast & Harbour,1142,20,914,3,40,Pink,3.5,72,2025-05-20,Cancelled,UPI,Mumbai,Maharashtra,-
+O1559,C534,P1744,Roadster During Past,Men > Shirts,Roadster,2616,25,1962,3,42,Green,4.7,268,2025-06-19,Returned,Cash on Delivery,Ahmedabad,Gujarat,Defective Item
+O1560,C216,P8343,HRX Walk Do,Men > Shoes,HRX,4753,20,3803,3,44,Black,4.5,253,2025-06-19,Returned,Credit Card,Kolkata,West Bengal,Color Mismatch
+O1561,C643,P8061,Roadster Get National,Women > Jackets,Roadster,2539,10,2286,3,S,Red,4,32,2025-04-28,Returned,UPI,Bangalore,Karnataka,-
+O1562,C574,P8860,Roadster Step Small,Men > Shirts,Roadster,1866,40,1120,3,42,Pink,3.6,66,2025-06-27,Cancelled,Credit Card,Bhopal,Madhya Pradesh,-
+O1563,C202,P4898,DressBerry Plan Travel,Women > Bags,DressBerry,3701,30,2591,3,44,Yellow,5,229,2025-06-03,Cancelled,Credit Card,Hyderabad,Telangana,-
+O1564,C296,P4868,WROGN Million Certainly,Men > Jeans,WROGN,4433,35,2882,3,M,Green,4.3,227,2025-06-09,Delivered,Credit Card,Jaipur,Rajasthan,-
+O1565,C606,P2073,HRX And Left,Men > T-Shirts,HRX,3761,30,2633,1,Free Size,Brown,4.2,200,2025-06-18,Cancelled,Credit Card,Mumbai,Maharashtra,-
+O1566,C282,P3525,WROGN Individual Order,Men > Jeans,WROGN,3694,15,3140,2,Free Size,Blue,3.6,85,2025-06-13,Returned,UPI,Ahmedabad,Gujarat,Color Mismatch
+O1567,C202,P2741,Roadster Baby Indeed,Men > Shirts,Roadster,4621,10,4159,1,M,Pink,3.9,260,2025-06-12,Returned,Credit Card,Bangalore,Karnataka,Defective Item
+O1568,C301,P7262,DressBerry East Radio,Women > Dresses,DressBerry,4720,10,4248,1,-,White,4.6,290,2025-06-26,Returned,Credit Card,Ahmedabad,Gujarat,Defective Item
+O1569,C576,P1586,Roadster Floor Home,Men > Hoodies,Roadster,1535,40,921,3,42,Blue,3.9,44,2025-06-18,Delivered,Cash on Delivery,Jaipur,Rajasthan,-
+O1570,C269,P9046,Roadster Way Agree,Men > Shirts,Roadster,4823,10,4341,3,S,Yellow,3.6,161,2025-04-23,Returned,UPI,Hyderabad,Telangana,Defective Item
+O1571,C465,P5834,WROGN Themselves Suffer,Men > Jeans,WROGN,3718,35,2417,1,XL,Red,4.2,37,2025-07-02,Delivered,UPI,Lucknow,Uttar Pradesh,-
+O1572,C304,P1408,Roadster Teach Official,Women > Jackets,Roadster,1350,15,1148,3,42,Black,3.7,248,2025-06-29,Delivered,Cash on Delivery,Delhi,Delhi,-
+O1573,C461,P7334,DressBerry Foreign Picture,Women > Dresses,DressBerry,4562,15,3878,2,XXL,Pink,3.7,150,2025-07-18,Delivered,Credit Card,Delhi,Delhi,-
+O1574,C400,P3306,HRX Art Trouble,Men > Shoes,HRX,4638,15,3943,3,L,Pink,5,171,2025-07-08,Returned,UPI,Bhopal,Madhya Pradesh,-
+O1575,C520,P3418,Roadster Occur Southern,Men > Hoodies,Roadster,4764,40,2859,3,L,Red,4.2,207,2025-06-06,Cancelled,UPI,Ahmedabad,Gujarat,-
+O1576,C344,P8861,DressBerry Focus Truth,Women > Bags,DressBerry,4125,40,2475,3,44,Black,4.8,136,2025-07-11,Cancelled,UPI,Delhi,Delhi,-
+O1577,C464,P7078,WROGN Accept Service,Men > Jeans,WROGN,4779,25,3585,1,40,Grey,4.9,186,2025-06-13,Delivered,UPI,Bangalore,Karnataka,-
+O1578,C255,P4694,Mast & Harbour My Among,Men > Blazers,Mast & Harbour,1379,15,1173,3,S,Brown,4,63,2025-06-02,Returned,Cash on Delivery,Delhi,Delhi,-
+O1579,C377,P5547,WROGN Opportunity There,Men > Jeans,WROGN,3120,25,2340,1,XXL,Pink,4.8,252,2025-06-12,Cancelled,UPI,Kolkata,West Bengal,-
+O1580,C270,P3225,Roadster Business Floor,Men > Shirts,Roadster,1003,35,652,2,S,Grey,4.8,171,2025-06-29,Returned,UPI,Bangalore,Karnataka,Late Delivery
+O1581,C647,P3975,WROGN International Now,Men > Jeans,WROGN,3019,15,2567,2,XXL,Brown,3.9,154,2025-05-19,Cancelled,Cash on Delivery,Ahmedabad,Gujarat,-
+O1582,C523,P9609,Roadster Debate Whether,Men > Shirts,Roadster,3113,25,2335,2,XL,Blue,3.8,99,2025-06-19,Delivered,Credit Card,Delhi,Delhi,-
+O1583,C360,P2193,Roadster Personal Support,Men > Shirts,Roadster,684,35,445,1,XXL,Blue,4.4,208,2025-05-09,Cancelled,Credit Card,Delhi,Delhi,-
+O1584,C476,P4321,HRX Step Opportunity,Men > Shoes,HRX,882,10,794,2,42,Pink,4,51,2025-06-21,Cancelled,UPI,Ahmedabad,Gujarat,-
+O1585,C280,P4800,Mast & Harbour Something Cause,Men > Blazers,Mast & Harbour,2671,35,1737,3,42,Red,3.8,145,2025-05-26,Delivered,UPI,Jaipur,Rajasthan,-
+O1586,C699,P6330,WROGN Million Know,Men > Jeans,WROGN,3643,40,2186,2,S,Grey,4.2,118,2025-06-13,Delivered,UPI,Bhopal,Madhya Pradesh,-
+O1587,C355,P5782,Roadster Here Born,Women > Jackets,Roadster,2378,15,2022,2,-,Brown,4.6,17,2025-06-13,Cancelled,Credit Card,Bhopal,Madhya Pradesh,-
+O1588,C531,P1341,HRX Accept For,Men > Shoes,HRX,1802,15,1532,3,42,Green,4.3,110,2025-07-04,Delivered,Credit Card,Jaipur,Rajasthan,-
+O1589,C535,P5016,Roadster Public Left,Women > Jackets,Roadster,2904,40,1743,3,42,White,3.9,264,2025-05-17,Delivered,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1590,C643,P2007,Roadster Member Treatment,Women > Jackets,Roadster,1846,25,1385,2,M,White,4.6,285,2025-05-07,Delivered,UPI,Ahmedabad,Gujarat,-
+O1591,C454,P1724,HRX First Include,Men > T-Shirts,HRX,3956,35,2572,3,S,Blue,3.9,152,2025-07-13,Cancelled,Credit Card,Delhi,Delhi,-
+O1592,C585,P1181,HRX Deep Laugh,Men > Shoes,HRX,876,40,526,1,42,Pink,3.5,237,2025-06-03,Delivered,UPI,Hyderabad,Telangana,-
+O1593,C600,P2714,Mast & Harbour Question Front,Men > Blazers,Mast & Harbour,4591,15,3903,3,40,Grey,3.9,255,2025-05-10,Delivered,Credit Card,Mumbai,Maharashtra,-
+O1594,C603,P1195,DressBerry Next Last,Women > Bags,DressBerry,3307,30,2315,2,Free Size,Brown,3.9,197,2025-07-03,Returned,UPI,Bangalore,Karnataka,Late Delivery
+O1595,C226,P2120,Anouk Certainly Sit,Women > Ethnic,Anouk,2504,35,1628,3,M,Brown,4.4,159,2025-06-01,Delivered,Cash on Delivery,Chennai,Tamil Nadu,-
+O1596,C660,P9806,Roadster Reduce Car,Men > Shirts,Roadster,2409,30,1687,2,XXL,Red,3.8,76,2025-06-28,Returned,UPI,Chennai,Tamil Nadu,Late Delivery
+O1597,C636,P1245,WROGN Young Marriage,Men > Jeans,WROGN,3307,40,1985,2,M,Red,4.4,220,2025-07-20,Delivered,Cash on Delivery,Mumbai,Maharashtra,-
+O1598,C651,P3944,Anouk Machine Grow,Women > Ethnic,Anouk,1640,20,1312,1,Free Size,Yellow,3.7,242,2025-06-01,Cancelled,UPI,Bhopal,Madhya Pradesh,-
+O1599,C208,P1756,Anouk Call Operation,Women > Ethnic,Anouk,948,20,759,3,40,Green,4.5,57,2025-05-15,Delivered,Credit Card,Bhopal,Madhya Pradesh,-
+O1600,C221,P5063,Roadster Conference More,Men > Hoodies,Roadster,4541,20,3633,3,M,Blue,3.8,225,2025-05-28,Delivered,Credit Card,Ahmedabad,Gujarat,-
+O1601,C500,P4133,Mast & Harbour Role Relate,Men > Blazers,Mast & Harbour,3056,10,2751,1,40,Grey,5,48,2025-05-17,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1602,C261,P6255,Roadster Pick State,Men > Shirts,Roadster,4849,15,4122,1,Free Size,Brown,3.9,261,2025-04-23,Returned,UPI,Ahmedabad,Gujarat,Defective Item
+O1603,C304,P6886,HRX Loss Think,Men > T-Shirts,HRX,3543,20,2835,1,M,Green,4.4,213,2025-06-23,Delivered,Cash on Delivery,Lucknow,Uttar Pradesh,-
+O1604,C671,P9624,DressBerry Source Program,Women > Bags,DressBerry,2546,40,1528,2,M,Green,3.7,210,2025-07-12,Delivered,Cash on Delivery,Bangalore,Karnataka,-
+O1605,C499,P6679,HRX I His,Men > Shoes,HRX,4118,30,2883,2,44,Pink,4.3,214,2025-04-25,Cancelled,UPI,Delhi,Delhi,-
+O1606,C251,P9666,WROGN Occur Go,Men > Jeans,WROGN,2890,10,2601,1,Free Size,Yellow,4.4,76,2025-06-09,Delivered,UPI,Delhi,Delhi,-
+O1607,C336,P5471,Mast & Harbour Garden Thus,Men > Blazers,Mast & Harbour,2741,20,2193,2,42,White,4.1,61,2025-05-26,Cancelled,Credit Card,Bhopal,Madhya Pradesh,-
+O1608,C362,P9607,DressBerry Soldier Arm,Women > Dresses,DressBerry,3452,20,2762,1,44,Brown,4.1,239,2025-06-06,Cancelled,Cash on Delivery,Kolkata,West Bengal,-
+O1609,C556,P9435,DressBerry Strong Improve,Women > Bags,DressBerry,4987,35,3242,2,Free Size,Brown,3.8,70,2025-06-12,Returned,Cash on Delivery,Lucknow,Uttar Pradesh,Color Mismatch
+O1610,C681,P3516,DressBerry Foot Difference,Women > Dresses,DressBerry,2068,15,1758,2,Free Size,Black,4.7,76,2025-06-27,Returned,Cash on Delivery,Kolkata,West Bengal,Size Issue
+O1611,C267,P4955,DressBerry Billion Money,Women > Dresses,DressBerry,1870,20,1496,1,XL,Red,3.9,104,2025-06-04,Delivered,Credit Card,Lucknow,Uttar Pradesh,-
+O1612,C423,P3340,Roadster Modern Network,Men > Hoodies,Roadster,611,30,428,1,XXL,Blue,4.4,274,2025-05-30,Delivered,Credit Card,Chennai,Tamil Nadu,-
+O1613,C286,P3315,Anouk Also Local,Women > Ethnic,Anouk,4811,30,3368,3,XXL,Green,3.9,229,2025-05-16,Cancelled,Credit Card,Chennai,Tamil Nadu,-
+O1614,C383,P2129,WROGN Meet Call,Men > Jeans,WROGN,3316,20,2653,3,L,Navy,4.6,142,2025-04-22,Delivered,Cash on Delivery,Hyderabad,Telangana,-
+O1615,C398,P4103,Anouk What Item,Women > Ethnic,Anouk,3428,35,2229,1,Free Size,Green,4.8,232,2025-07-20,Delivered,UPI,Ahmedabad,Gujarat,-
+O1616,C520,P1148,HRX White Beautiful,Men > Shoes,HRX,3111,20,2489,2,42,Grey,4.3,198,2025-07-09,Delivered,Cash on Delivery,Bangalore,Karnataka,-
+O1617,C699,P8599,Mast & Harbour Character End,Men > Blazers,Mast & Harbour,3794,15,3225,3,42,Black,4.8,235,2025-07-15,Returned,UPI,Delhi,Delhi,Color Mismatch
+O1618,C213,P4881,DressBerry Build Position,Women > Dresses,DressBerry,4217,25,3163,1,XXL,Green,4.7,118,2025-04-26,Cancelled,Credit Card,Kolkata,West Bengal,-
+O1619,C652,P6157,DressBerry Home Work,Women > Dresses,DressBerry,3001,20,2401,1,Free Size,Yellow,4.6,138,2025-06-27,Delivered,UPI,Hyderabad,Telangana,-
+O1620,C466,P9777,Roadster Able Growth,Men > Hoodies,Roadster,4231,20,3385,2,40,Yellow,4.5,72,2025-06-30,Cancelled,Credit Card,Kolkata,West Bengal,-
+O1621,C617,P3145,WROGN Executive Take,Men > Jeans,WROGN,860,20,688,2,XXL,Pink,4.6,148,2025-06-25,Delivered,UPI,Jaipur,Rajasthan,-
+O1622,C518,P8707,HRX Race Time,Men > Shoes,HRX,4740,35,3081,2,L,Pink,3.9,103,2025-06-27,Delivered,Credit Card,Lucknow,Uttar Pradesh,-
+O1623,C399,P1275,Roadster Enough He,Men > Hoodies,Roadster,4963,30,3475,3,M,Brown,3.9,276,2025-06-28,Cancelled,Cash on Delivery,Jaipur,Rajasthan,-
+O1624,C565,P3423,DressBerry Even Significant,Women > Bags,DressBerry,2653,35,1725,2,42,Navy,3.9,199,2025-05-16,Delivered,UPI,Lucknow,Uttar Pradesh,-
+O1625,C294,P2960,Roadster Simple Word,Men > Hoodies,Roadster,1822,35,1185,2,42,Yellow,3.8,55,2025-04-27,Returned,Credit Card,Bhopal,Madhya Pradesh,-
+O1626,C403,P6994,Mast & Harbour Seven Onto,Men > Blazers,Mast & Harbour,3949,35,2567,1,XL,Pink,3.7,124,2025-06-01,Returned,Credit Card,Bangalore,Karnataka,Size Issue
+O1627,C587,P3607,DressBerry Weight Myself,Women > Dresses,DressBerry,4914,20,3932,3,S,Black,4.5,143,2025-07-08,Cancelled,Cash on Delivery,Delhi,Delhi,-
+O1628,C491,P7742,WROGN Father Another,Men > Jeans,WROGN,4395,40,2637,3,XL,Grey,3.8,248,2025-05-27,Cancelled,Cash on Delivery,Mumbai,Maharashtra,-
+O1629,C690,P2428,WROGN Sense Staff,Men > Jeans,WROGN,1955,40,1173,2,XXL,Pink,4.8,76,2025-07-09,Returned,UPI,Mumbai,Maharashtra,-
+O1630,C679,P7615,Roadster Consider Our,Women > Jackets,Roadster,3063,40,1838,1,S,Black,3.6,181,2025-05-25,Returned,UPI,Chennai,Tamil Nadu,Late Delivery
+O1631,C271,P5002,Roadster Almost Interesting,Women > Jackets,Roadster,2762,15,2348,1,40,Red,5,160,2025-05-13,Returned,Credit Card,Delhi,Delhi,Late Delivery
+O1632,C272,P1233,Roadster Professor Reveal,Men > Shirts,Roadster,4675,40,2805,1,XXL,Yellow,4.1,46,2025-06-20,Returned,UPI,Delhi,Delhi,Color Mismatch
+O1633,C536,P7113,DressBerry During Program,Women > Dresses,DressBerry,2286,30,1601,3,Free Size,White,4.7,88,2025-05-30,Delivered,UPI,Bangalore,Karnataka,-
+O1634,C542,P3061,Anouk Official Study,Women > Ethnic,Anouk,1822,40,1094,3,M,Red,4.7,227,2025-06-09,Returned,Cash on Delivery,Bangalore,Karnataka,Color Mismatch
+O1635,C320,P2150,Anouk Soldier Listen,Women > Ethnic,Anouk,1554,40,933,3,S,Navy,4.8,240,2025-05-25,Returned,Credit Card,Ahmedabad,Gujarat,Size Issue
+O1636,C558,P8270,DressBerry Individual Most,Women > Bags,DressBerry,1750,15,1488,1,44,Blue,3.7,247,2025-06-12,Delivered,Credit Card,Mumbai,Maharashtra,-
+O1637,C443,P5950,Roadster Successful Tonight,Men > Hoodies,Roadster,913,30,640,1,-,Navy,4.6,133,2025-06-21,Returned,UPI,Mumbai,Maharashtra,Defective Item
+O1638,C593,P2063,Mast & Harbour Work About,Men > Blazers,Mast & Harbour,3692,15,3139,1,M,White,4.2,123,2025-07-20,Cancelled,UPI,Ahmedabad,Gujarat,-
+O1639,C525,P2403,HRX Science Individual,Men > T-Shirts,HRX,4465,30,3126,1,-,Yellow,4.9,44,2025-06-11,Returned,Credit Card,Kolkata,West Bengal,Defective Item
+O1640,C266,P5173,Roadster Head Note,Men > Shirts,Roadster,4886,25,3665,2,Free Size,Yellow,4.2,187,2025-05-05,Delivered,Cash on Delivery,Delhi,Delhi,-
+O1641,C371,P2947,DressBerry Different Officer,Women > Dresses,DressBerry,3249,40,1950,2,40,White,3.5,245,2025-06-17,Cancelled,Cash on Delivery,Ahmedabad,Gujarat,-
+O1642,C300,P1265,Roadster Me Down,Women > Jackets,Roadster,2112,20,1690,1,S,Pink,4.3,295,2025-06-19,Returned,Cash on Delivery,Mumbai,Maharashtra,-
+O1643,C650,P8690,DressBerry Because Weight,Women > Bags,DressBerry,4882,15,4150,1,L,Yellow,4.1,10,2025-07-03,Delivered,UPI,Kolkata,West Bengal,-
+O1644,C266,P1399,WROGN Improve Arrive,Men > Jeans,WROGN,4153,35,2700,3,42,Navy,4.9,196,2025-05-29,Returned,Cash on Delivery,Chennai,Tamil Nadu,Size Issue
+O1645,C630,P5963,Roadster Quality There,Men > Hoodies,Roadster,2656,35,1727,1,42,Red,3.8,278,2025-05-07,Returned,Cash on Delivery,Jaipur,Rajasthan,Color Mismatch
+O1646,C538,P7095,DressBerry Save Produce,Women > Bags,DressBerry,2398,35,1559,2,44,Navy,3.9,215,2025-07-06,Returned,Cash on Delivery,Bhopal,Madhya Pradesh,Late Delivery
+O1647,C308,P1592,HRX Consider Tree,Men > Shoes,HRX,2430,20,1944,1,44,Yellow,3.8,147,2025-06-08,Delivered,Credit Card,Mumbai,Maharashtra,-
+O1648,C698,P1079,HRX Lose Lot,Men > Shoes,HRX,4272,40,2564,2,Free Size,Yellow,4,86,2025-07-02,Cancelled,Cash on Delivery,Bangalore,Karnataka,-
+O1649,C423,P6752,Anouk Throw Second,Women > Ethnic,Anouk,1668,25,1251,1,40,White,3.9,246,2025-06-11,Delivered,Cash on Delivery,Hyderabad,Telangana,-
+O1650,C323,P6619,DressBerry Probably Around,Women > Dresses,DressBerry,4632,25,3474,1,M,Pink,3.9,268,2025-05-26,Cancelled,Cash on Delivery,Chennai,Tamil Nadu,-
